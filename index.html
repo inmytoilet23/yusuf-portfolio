@@ -1,1170 +1,4153 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>YUSUF.M — Graphic Designer</title>
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23080808'/%3E%3Ctext x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='Arial Black,sans-serif' font-weight='900' font-size='18' fill='%23c8f135'%3EY%3C/text%3E%3C/svg%3E"/>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet"/>
+<title>Yusuf Maulana — Graphic Designer</title>
+<meta name="description" content="Portfolio of Yusuf Maulana (ysfvisual.my.id) — Jakarta-based Graphic Designer specializing in Brand Identity, Social Media Campaigns, Poster Design, Apparel Graphics, and AI-Assisted 3D/2D Animation."/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://ysfvisual.my.id/"/>
+<meta property="og:title" content="Yusuf Maulana — Graphic Designer"/>
+<meta property="og:description" content="Visual identity, campaign design, poster craft, apparel graphics, and AI-assisted 3D/2D creative direction by Jakarta-based Graphic Designer Yusuf Maulana."/>
+<meta property="og:image" content="https://ysfvisual.my.id/warjon.jpg"/>
+<meta name="theme-color" content="#F4F2EC"/>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23121211'/%3E%3Ctext x='50%25' y='52%25' dominant-baseline='central' text-anchor='middle' font-family='Helvetica Neue,Arial,sans-serif' font-weight='700' font-size='13' letter-spacing='-0.5' fill='%23F4F2EC'%3EYM%3C/text%3E%3Crect x='24' y='24' width='4' height='4' fill='%23D9381E'/%3E%3C/svg%3E"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+<script>
+  (function () {
+    try {
+      var savedTheme = localStorage.getItem('ym_theme');
+      if (savedTheme === 'dark' || savedTheme === 'light') {
+        document.documentElement.setAttribute('data-theme', savedTheme);
+      }
+      var savedLang = localStorage.getItem('ym_lang');
+      if (savedLang === 'id' || savedLang === 'en') {
+        document.documentElement.setAttribute('lang', savedLang);
+      }
+    } catch (e) {}
+  })();
+</script>
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 :root {
-  --black:   #080808;
-  --black2:  #0e0e0e;
-  --black3:  #141414;
-  --lime:    #c8f135;
-  --lime2:   #a8d120;
-  --white:   #f0ebe0;
-  --dim:     #686460;
-  --dim2:    #888480;
-  --border:  rgba(255,255,255,0.07);
+  --bg:           #F4F2EC;
+  --bg-elevated:  #FAF9F5;
+  --bg-subtle:    #EAE6DD;
+  --mat-bg:       #E7E3DA;
+  --ink:          #121211;
+  --ink-2:        #474642;
+  --ink-3:        #76736C;
+  --line:         rgba(18, 18, 17, 0.13);
+  --line-strong:  rgba(18, 18, 17, 0.30);
+  --accent:       #D9381E;
+  --accent-soft:  rgba(217, 56, 30, 0.09);
+  --nav-bg:       rgba(244, 242, 236, 0.88);
+  --btn-bg:       #121211;
+  --btn-ink:      #F4F2EC;
+  --btn-bg-hover: #2C2B28;
+  --shadow-lg:    0 32px 80px rgba(18, 18, 17, 0.14);
+  --font-display: 'Inter Tight', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body:    'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-serif:   'Instrument Serif', Georgia, serif;
+  --font-mono:    'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  --gutter:       clamp(20px, 5vw, 64px);
+  --max-w:        1380px;
+  --nav-h:        64px;
+  --ease:         cubic-bezier(0.22, 1, 0.36, 1);
 }
-.svc-icon svg { width: 22px; height: 22px; color: var(--lime); }
 
-html { scroll-behavior: smooth; }
+html[data-theme="dark"] {
+  --bg:           #0D0D0C;
+  --bg-elevated:  #151513;
+  --bg-subtle:    #1B1A17;
+  --mat-bg:       #191916;
+  --ink:          #F2EFE9;
+  --ink-2:        #B4B0A7;
+  --ink-3:        #7E7A72;
+  --line:         rgba(242, 239, 233, 0.12);
+  --line-strong:  rgba(242, 239, 233, 0.28);
+  --accent:       #FF5133;
+  --accent-soft:  rgba(255, 81, 51, 0.13);
+  --nav-bg:       rgba(13, 13, 12, 0.88);
+  --btn-bg:       #F2EFE9;
+  --btn-ink:      #0D0D0C;
+  --btn-bg-hover: #DBD7CE;
+  --shadow-lg:    0 32px 90px rgba(0, 0, 0, 0.65);
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  background: var(--bg);
+}
 
 body {
-  background: var(--black);
-  color: var(--white);
-  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  line-height: 1.6;
   overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 0.35s var(--ease), color 0.35s var(--ease);
 }
 
-/* ── GRAIN TEXTURE ── */
+/* Subtle tactile paper noise */
 body::after {
   content: '';
-  position: fixed; inset: 0;
-  pointer-events: none; z-index: 9999;
-  opacity: 0.032;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  background-size: 220px 220px;
-}
-
-/* ── NAV ── */
-nav {
-  position: fixed; top: 0; left: 0; right: 0; z-index: 200;
-  display: flex; justify-content: space-between; align-items: center;
-  padding: 0 6vw; height: 58px;
-  background: rgba(8,8,8,0.88);
-  backdrop-filter: blur(20px);
-  border-bottom: 1px solid var(--border);
-}
-.nav-logo {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 1.25rem; letter-spacing: .14em;
-  color: var(--lime); text-decoration: none;
-}
-.nav-links { display: flex; gap: 2.5rem; list-style: none; align-items: center; }
-.nav-links a {
-  color: var(--dim2); text-decoration: none;
-  font-size: .72rem; font-weight: 500;
-  letter-spacing: .12em; text-transform: uppercase;
-  transition: color .2s;
-}
-.nav-links a:hover { color: var(--white); }
-.nav-hire {
-  background: var(--lime); color: #000 !important;
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: .9rem; letter-spacing: .1em;
-  padding: 7px 22px;
-  transition: background .2s !important;
-}
-.nav-hire:hover { background: var(--lime2) !important; }
-
-/* ── HERO ── */
-#hero {
-  min-height: 100vh;
-  display: flex; flex-direction: column; justify-content: flex-end;
-  padding: 58px 6vw 0;
-  position: relative; overflow: hidden;
-}
-
-/* oversized background "YUSUF" */
-.hero-bg-word {
-  position: absolute;
-  top: 50%; left: 50%;
-  transform: translate(-50%, -52%);
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: clamp(160px, 28vw, 340px);
-  color: transparent;
-  -webkit-text-stroke: 1px rgba(255,255,255,0.04);
-  white-space: nowrap;
-  pointer-events: none; user-select: none;
-  letter-spacing: .06em;
-}
-
-/* subtle lime glow top-right */
-.hero-glow {
-  position: absolute;
-  top: -10%; right: -5%;
-  width: 55vw; height: 55vw;
-  background: radial-gradient(circle, rgba(200,241,53,0.055) 0%, transparent 65%);
+  position: fixed;
+  inset: 0;
   pointer-events: none;
+  z-index: 9000;
+  opacity: 0.025;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 180px 180px;
 }
 
-.hero-inner { position: relative; z-index: 2; }
+a { color: inherit; }
+button { font-family: inherit; color: inherit; }
 
-.hero-avail {
-  display: inline-flex; align-items: center; gap: 8px;
-  font-size: .68rem; font-weight: 600;
-  letter-spacing: .16em; text-transform: uppercase;
-  color: var(--lime); margin-bottom: 1.6rem;
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
 }
-.hero-avail::before {
+
+.container {
+  width: 100%;
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding-inline: var(--gutter);
+}
+
+/* ── SCROLL PROGRESS BAR ── */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2px;
+  width: 0%;
+  background: var(--accent);
+  z-index: 300;
+  pointer-events: none;
+  transition: width 0.08s linear;
+}
+
+section[id] {
+  scroll-margin-top: calc(var(--nav-h) + 12px);
+}
+
+/* ── NAVIGATION ── */
+.site-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--nav-h);
+  z-index: 200;
+  background: var(--nav-bg);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom: 1px solid var(--line);
+  transition: background-color 0.35s var(--ease), border-color 0.35s var(--ease);
+}
+
+.nav-inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.brand-square {
+  width: 8px;
+  height: 8px;
+  background: var(--accent);
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.brand-name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: clamp(1.1rem, 1.75vw, 1.8rem);
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  position: relative;
+  padding: 6px 0;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.nav-links a::after {
   content: '';
-  width: 7px; height: 7px; border-radius: 50%;
-  background: var(--lime);
-  animation: blink 1.8s ease infinite;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: var(--ink);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.28s var(--ease);
 }
-@keyframes blink { 0%,100%{opacity:1} 50%{opacity:.25} }
 
-h1 {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: clamp(80px, 13.5vw, 190px);
-  line-height: .88; letter-spacing: .015em;
-  color: var(--white); margin-bottom: 0;
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--ink);
 }
-h1 .accent { color: var(--lime); }
 
-.hero-bottom {
-  display: grid; grid-template-columns: 1fr 1fr;
-  gap: 3rem; align-items: end;
-  padding: 2.5rem 0 4rem;
-  border-top: 1px solid var(--border);
-  margin-top: 2.2rem;
+.nav-links a.active::after,
+.nav-links a:hover::after {
+  transform: scaleX(1);
 }
-.hero-desc {
-  font-size: .95rem; color: var(--dim2);
-  line-height: 1.8; max-width: 420px;
-}
-.hero-right { display: flex; flex-direction: column; align-items: flex-end; gap: 1.5rem; }
 
-.hero-btns { display: flex; gap: .75rem; flex-wrap: wrap; justify-content: flex-end; }
-.btn-primary {
-  background: var(--lime); color: #000;
-  font-weight: 600; font-size: .85rem;
-  letter-spacing: .04em;
-  padding: 13px 28px; border-radius: 100px;
+.nav-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+/* Segmented Language Toggle */
+.lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  padding: 2px;
+  background: var(--bg-elevated);
+}
+
+.lang-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  padding: 5px 10px;
+  border-radius: 999px;
+  color: var(--ink-3);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.lang-btn.active {
+  background: var(--btn-bg);
+  color: var(--btn-ink);
+}
+
+/* Theme Switch */
+.theme-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  border: 1px solid var(--line-strong);
+  background: var(--bg-elevated);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink);
+  transition: border-color 0.2s ease, transform 0.25s var(--ease), background-color 0.2s ease;
+}
+
+.theme-btn:hover {
+  border-color: var(--ink);
+  transform: rotate(15deg);
+}
+
+.theme-btn svg {
+  width: 15px;
+  height: 15px;
+}
+
+html[data-theme="light"] .icon-sun { display: none; }
+html[data-theme="dark"] .icon-moon { display: none; }
+
+.nav-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   text-decoration: none;
-  transition: background .2s, transform .2s;
+  background: var(--btn-bg);
+  color: var(--btn-ink);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 9px 16px;
+  border-radius: 999px;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, transform 0.2s var(--ease);
 }
-.btn-primary:hover { background: var(--lime2); transform: translateY(-2px); }
-.btn-secondary {
-  background: transparent; color: var(--white);
-  font-weight: 500; font-size: .85rem;
-  letter-spacing: .04em;
-  padding: 13px 28px; border-radius: 100px;
-  border: 1.5px solid rgba(255,255,255,0.25);
+
+.nav-cta:hover {
+  background: var(--btn-bg-hover);
+  transform: translateY(-1px);
+}
+
+/* Mobile Hamburger */
+.nav-burger {
+  display: none;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--bg-elevated);
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.nav-burger span {
+  display: block;
+  width: 16px;
+  height: 1.5px;
+  background: var(--ink);
+  transition: transform 0.28s var(--ease), opacity 0.2s ease;
+}
+
+.nav-burger.open span:nth-child(1) { transform: translateY(3.25px) rotate(45deg); }
+.nav-burger.open span:nth-child(2) { transform: translateY(-3.25px) rotate(-45deg); }
+
+.mobile-drawer {
+  position: fixed;
+  inset: var(--nav-h) 0 0 0;
+  background: var(--bg);
+  z-index: 190;
+  padding: 1.5rem var(--gutter) 2.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.5rem;
+  overflow-y: auto;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  transition: opacity 0.3s var(--ease), transform 0.3s var(--ease), visibility 0.3s;
+}
+
+.mobile-drawer.open {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.mobile-drawer-links {
+  display: flex;
+  flex-direction: column;
+  border-top: 1px solid var(--line);
+}
+
+.mobile-drawer-links a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: clamp(0.85rem, 2.2vh, 1.1rem) 0;
+  border-bottom: 1px solid var(--line);
   text-decoration: none;
-  transition: border-color .2s, color .2s, transform .2s;
-}
-.btn-secondary:hover { border-color: var(--lime); color: var(--lime); transform: translateY(-2px); }
-
-.hero-tags { display: flex; gap: .6rem; flex-wrap: wrap; justify-content: flex-end; }
-.hero-tag-pill {
-  font-size: .7rem; font-weight: 500;
-  letter-spacing: .06em;
-  color: var(--dim2);
-  border: 1px solid var(--border);
-  padding: 5px 14px; border-radius: 100px;
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 4.6vw, 1.8rem);
+  font-weight: 500;
+  letter-spacing: -0.02em;
 }
 
-/* ── MARQUEE ── */
-.marquee {
-  overflow: hidden;
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
-  padding: 12px 0;
-  background: var(--black2);
+.mobile-drawer-links a span {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--ink-3);
 }
-.marquee-track {
-  display: flex; animation: mq 24s linear infinite; white-space: nowrap;
-}
-.mq-item {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 1rem; letter-spacing: .12em;
-  color: rgba(240,235,224,.2); padding: 0 2rem; flex-shrink: 0;
-}
-.mq-dot { color: var(--lime) !important; opacity: .7; }
-@keyframes mq { from{transform:translateX(0)} to{transform:translateX(-50%)} }
 
-/* ── SECTION SHARED ── */
-.section { padding: 100px 6vw; }
-.section-top {
-  display: flex; justify-content: space-between; align-items: flex-end;
-  margin-bottom: 3.5rem;
-  padding-bottom: 2rem;
-  border-bottom: 1px solid var(--border);
+.mobile-drawer-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
 }
-.s-label {
-  font-size: .68rem; font-weight: 600;
-  letter-spacing: .18em; text-transform: uppercase;
-  color: var(--lime); margin-bottom: .8rem;
+
+.mobile-drawer-tools {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
 }
-.s-title {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: clamp(42px, 7vw, 88px);
-  letter-spacing: .03em; line-height: 1;
+
+/* ── HERO SECTION ── */
+.hero {
+  padding-top: var(--nav-h);
+  position: relative;
 }
-.s-count {
-  font-family: 'Playfair Display', serif;
-  font-style: italic; font-size: 3.5rem;
-  color: rgba(255,255,255,.06); line-height: 1;
+
+.hero-rail {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--line);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.rail-cell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.rail-cell.center { justify-content: center; }
+.rail-cell.right { justify-content: flex-end; }
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+  position: relative;
+  flex-shrink: 0;
+}
+
+.status-dot::after {
+  content: '';
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 1px solid var(--accent);
+  opacity: 0.45;
+  animation: pulse-ring 2.4s ease-out infinite;
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(0.75); opacity: 0.65; }
+  100% { transform: scale(1.7); opacity: 0; }
+}
+
+.hero-stage {
+  position: relative;
+  padding: clamp(2.4rem, 5vw, 4.4rem) 0 clamp(2rem, 3.6vw, 3.1rem);
+}
+
+/* Print crop registration marks */
+.reg-mark {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  pointer-events: none;
+  opacity: 0.32;
+}
+
+.reg-mark::before,
+.reg-mark::after {
+  content: '';
+  position: absolute;
+  background: var(--ink);
+}
+
+.reg-mark::before { width: 14px; height: 1px; top: 6.5px; left: 0; }
+.reg-mark::after  { height: 14px; width: 1px; left: 6.5px; top: 0; }
+
+.reg-tl { top: 18px; left: 0; }
+.reg-tr { top: 18px; right: 0; }
+
+.hero-kicker {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin-bottom: 1.5rem;
+}
+
+.hero-kicker .accent-bar {
+  width: 24px;
+  height: 1px;
+  background: var(--accent);
+  display: inline-block;
+}
+
+.hero-title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(2.85rem, 7.6vw, 6.9rem);
+  line-height: 0.97;
+  letter-spacing: -0.04em;
+  color: var(--ink);
+  max-width: 16ch;
+}
+
+.hero-title em {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  padding-right: 0.04em;
+}
+
+.hero-title .period {
+  color: var(--accent);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: clamp(1.8rem, 4.5vw, 4.5rem);
+  align-items: end;
+  margin-top: clamp(1.8rem, 3.6vw, 3rem);
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--line);
+}
+
+.hero-summary {
+  font-size: clamp(0.98rem, 1.25vw, 1.12rem);
+  line-height: 1.72;
+  color: var(--ink-2);
+  max-width: 56ch;
+}
+
+.hero-summary strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.hero-actions-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1.5rem;
+}
+
+.hero-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: flex-end;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-decoration: none;
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  font-weight: 500;
+  white-space: nowrap;
+  padding: 13px 24px;
+  border-radius: 999px;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: transform 0.22s var(--ease), background-color 0.22s ease, border-color 0.22s ease, color 0.22s ease;
+}
+
+.btn:hover { transform: translateY(-2px); }
+
+.btn-solid {
+  background: var(--btn-bg);
+  color: var(--btn-ink);
+}
+
+.btn-solid:hover { background: var(--btn-bg-hover); }
+
+.btn-outline {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--line-strong);
+}
+
+.btn-outline:hover {
+  border-color: var(--ink);
+  background: var(--bg-elevated);
+}
+
+.discipline-strip {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.5rem 1.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.discipline-strip span b {
+  color: var(--accent);
+  font-weight: 500;
+  margin-right: 4px;
+}
+
+/* Client Credibility Bar */
+.clients-bar {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: var(--bg-elevated);
+  padding: 1.15rem 0;
+}
+
+.clients-bar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.clients-label {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+
+.clients-list {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.55rem clamp(1rem, 1.45vw, 1.5rem);
+  flex: 1;
+  justify-content: flex-end;
+}
+
+.client-name {
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  opacity: 0.84;
+  white-space: nowrap;
+  transition: opacity 0.2s ease, color 0.2s ease;
+}
+
+.client-name:hover {
+  opacity: 1;
+  color: var(--ink);
+}
+
+/* ── SECTION SHELL ── */
+.section {
+  padding: clamp(4.5rem, 8.5vw, 7.5rem) 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.section-alt {
+  background: var(--bg-elevated);
+}
+
+.section-header {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: end;
+  gap: 1rem 2rem;
+  padding-bottom: 1.75rem;
+  margin-bottom: clamp(2.2rem, 4vw, 3.5rem);
+  border-bottom: 1px solid var(--line);
+}
+
+.section-index {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  padding-bottom: 0.45rem;
+}
+
+.section-title {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(2rem, 4.4vw, 3.6rem);
+  line-height: 1;
+  letter-spacing: -0.035em;
+  color: var(--ink);
+}
+
+.section-title em {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+.section-meta {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  text-align: right;
+  padding-bottom: 0.35rem;
 }
 
 /* ── SELECTED WORKS ── */
-#works { padding-bottom: 0; }
-#works .section-top { padding: 0; padding-bottom: 2rem; margin-bottom: 0; }
+.works-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 2.2rem;
+}
 
-.works-header { padding: 80px 6vw 0; }
+.filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.filter-btn {
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--ink-2);
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 8px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.filter-btn .count {
+  opacity: 0.6;
+  font-size: 0.64rem;
+}
+
+.filter-btn:hover {
+  border-color: var(--line-strong);
+  color: var(--ink);
+}
+
+.filter-btn.active {
+  background: var(--btn-bg);
+  color: var(--btn-ink);
+  border-color: var(--btn-bg);
+}
+
+.filter-btn.active .count { opacity: 0.78; }
+
+.works-hint {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  color: var(--ink-3);
+  text-transform: uppercase;
+}
 
 .works-grid {
   display: grid;
-  grid-template-columns: repeat(12, 1fr);
-  gap: 1.5px;
-  background: rgba(255,255,255,0.06);
-  margin-top: 1.5px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.8rem, 3vw, 2.75rem);
 }
 
 .work-card {
-  background: var(--black2);
-  overflow: hidden; position: relative; cursor: pointer;
-}
-.work-card:hover .wc-img { transform: scale(1.04); }
-.work-card:hover .wc-hover { opacity: 1; }
-
-/* grid placement */
-.wc-1 { grid-column: 1/8; }
-.wc-2 { grid-column: 8/13; }
-.wc-3 { grid-column: 1/6; }
-.wc-4 { grid-column: 6/13; }
-
-.wc-img-wrap { overflow: hidden; position: relative; }
-.wc-img {
-  width: 100%; display: block;
-  aspect-ratio: 16/10; object-fit: cover;
-  transition: transform .5s ease;
-  background: var(--black3);
-}
-.wc-1 .wc-img { aspect-ratio: 16/10; }
-.wc-2 .wc-img { aspect-ratio: 4/3; }
-.wc-3 .wc-img { aspect-ratio: 4/3; }
-.wc-4 .wc-img { aspect-ratio: 16/10; }
-
-/* placeholder image bg colors */
-.wc-img.p1 { background: #0e1520; }
-.wc-img.p2 { background: #180e1a; }
-.wc-img.p3 { background: #0e1e12; }
-.wc-img.p4 { background: #1a1500; }
-
-/* placeholder content */
-.wc-img-inner {
-  position: absolute; inset: 0;
-  display: flex; align-items: center; justify-content: center;
-  flex-direction: column; gap: 12px;
-}
-.wc-placeholder-num {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: clamp(60px, 10vw, 120px);
-  color: rgba(255,255,255,.04);
-  letter-spacing: .06em; line-height: 1;
-}
-.wc-placeholder-hint {
-  font-size: .65rem; letter-spacing: .12em;
-  text-transform: uppercase; color: rgba(255,255,255,.12);
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  text-align: left;
+  padding: 0;
+  transition: opacity 0.35s var(--ease), transform 0.35s var(--ease);
 }
 
-.wc-hover {
-  position: absolute; inset: 0;
-  background: rgba(8,8,8,.6);
-  display: flex; align-items: center; justify-content: center;
-  opacity: 0; transition: opacity .3s;
-}
-.wc-hover-label {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: .9rem; letter-spacing: .2em;
-  color: var(--lime); border: 1px solid var(--lime);
-  padding: 10px 24px;
+.work-card.is-hidden {
+  display: none;
 }
 
-.wc-info {
-  padding: 1.4rem 1.6rem 1.6rem;
-  border-top: 1px solid var(--border);
-  display: flex; justify-content: space-between; align-items: flex-end;
-}
-.wc-meta { flex: 1; }
-.wc-cat {
-  font-size: .65rem; font-weight: 600;
-  letter-spacing: .14em; text-transform: uppercase;
-  color: var(--lime); margin-bottom: .4rem;
-}
-.wc-title {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 1.35rem; letter-spacing: .04em;
-  color: var(--white); line-height: 1.1;
-}
-.wc-year {
-  font-size: .72rem; font-weight: 300;
-  color: var(--dim); letter-spacing: .06em;
-  flex-shrink: 0; padding-left: 1rem;
-}
-
-/* ── ABOUT ── */
-#about { background: var(--black2); border-top: 1px solid var(--border); }
-.about-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 6vw; }
-.about-text p {
-  font-size: .96rem; color: var(--dim2);
-  line-height: 1.88; margin-bottom: 1rem;
-}
-.about-text strong { color: var(--white); }
-.about-quote {
-  margin-top: 2.5rem;
-  padding: 1.5rem 0;
-  border-top: 1px solid var(--border);
-  border-bottom: 1px solid var(--border);
-}
-.about-quote p {
-  font-family: 'Playfair Display', serif;
-  font-style: italic; font-size: 1.15rem;
-  line-height: 1.55; color: rgba(240,235,224,.65);
-}
-.tools-label {
-  font-size: .65rem; font-weight: 600;
-  letter-spacing: .16em; text-transform: uppercase;
-  color: var(--dim); margin-bottom: .8rem; margin-top: 2rem;
-  padding-bottom: .5rem;
-  border-bottom: 1px solid var(--border);
-}
-.tools-chips { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: 1.5rem; }
-.tc {
-  font-size: .78rem; font-weight: 400;
-  color: var(--dim2); border: 1px solid var(--border);
-  padding: 5px 14px;
-  transition: border-color .2s, color .2s; cursor: default;
-}
-.tc:hover { border-color: var(--lime); color: var(--lime); }
-.stats-grid {
-  display: grid; grid-template-columns: 1fr 1fr 1fr;
-  gap: 1px; background: var(--border);
-  border: 1px solid var(--border); margin-top: 2.5rem;
-}
-.stat-cell { background: var(--black2); padding: 1.3rem 1.4rem; }
-.stat-n {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 2.6rem; letter-spacing: .04em;
-  color: var(--white); line-height: 1;
-}
-.stat-l {
-  font-size: .66rem; font-weight: 500;
-  letter-spacing: .1em; text-transform: uppercase;
-  color: var(--dim); margin-top: 4px;
-}
-
-/* ── EXPERIENCE ── */
-#experience { border-top: 1px solid var(--border); }
-.exp-list { margin-top: 0; }
-.exp-row {
-  display: grid; grid-template-columns: 64px 180px 1fr auto;
-  gap: 2rem; align-items: start;
-  padding: 2.2rem 0;
-  border-bottom: 1px solid var(--border);
-  transition: background .2s;
-}
-.exp-row:hover { background: rgba(255,255,255,.015); }
-.exp-num {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 1rem; letter-spacing: .1em;
-  color: rgba(255,255,255,.12); padding-top: 3px;
-}
-.exp-yr {
-  font-size: .72rem; font-weight: 500;
-  letter-spacing: .06em; color: var(--dim);
-  padding-top: 4px; line-height: 1.5;
-}
-.exp-co {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 1.45rem; letter-spacing: .04em;
-  color: var(--white); line-height: 1; margin-bottom: .3rem;
-}
-.exp-role {
-  font-size: .7rem; font-weight: 600;
-  letter-spacing: .12em; text-transform: uppercase;
-  color: var(--lime); margin-bottom: .6rem;
-}
-.exp-desc { font-size: .84rem; color: var(--dim); line-height: 1.72; }
-.exp-badge {
-  font-size: .62rem; font-weight: 600;
-  letter-spacing: .1em; text-transform: uppercase;
-  color: var(--dim); border: 1px solid var(--border);
-  padding: 4px 10px; white-space: nowrap; margin-top: 4px;
-}
-
-/* ── SERVICES ── */
-#services { background: var(--black2); border-top: 1px solid var(--border); }
-.services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--border); }
-.svc-card {
-  background: var(--black2); padding: 2.5rem 2rem;
-  position: relative; overflow: hidden;
-  transition: background .25s;
-}
-.svc-card:hover { background: var(--black3); }
-.svc-card:hover .svc-num { opacity: .1; }
-.svc-num {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 5rem; color: rgba(255,255,255,.04);
-  line-height: 1; margin-bottom: .5rem;
-  transition: opacity .25s;
-  letter-spacing: .04em;
-}
-.svc-icon {
-  width: 40px; height: 40px;
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  display: flex; align-items: center; justify-content: center;
-  margin-bottom: 1.5rem;
-  font-size: 1.1rem;
-}
-.svc-title {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 1.5rem; letter-spacing: .04em;
-  color: var(--white); margin-bottom: .8rem;
-}
-.svc-desc {
-  font-size: .84rem; color: var(--dim);
-  line-height: 1.78; margin-bottom: 1.5rem;
-}
-.svc-list {
-  list-style: none;
-  display: flex; flex-direction: column; gap: .4rem;
-}
-.svc-list li {
-  font-size: .75rem; color: var(--dim2);
-  letter-spacing: .04em;
-  padding-left: 14px; position: relative;
-}
-.svc-list li::before {
-  content: '→';
-  position: absolute; left: 0;
-  color: var(--lime); font-size: .7rem;
-}
-
-/* ── CONTACT ── */
-#contact { text-align: center; border-top: 1px solid var(--border); }
-.ct-big {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: clamp(56px, 11vw, 150px);
-  line-height: .9; letter-spacing: .02em;
-  color: var(--white); margin-bottom: 2rem;
-}
-.ct-big .accent { color: var(--lime); }
-.ct-sub {
-  font-size: .96rem; color: var(--dim2);
-  max-width: 400px; margin: 0 auto 3rem;
-  line-height: 1.78;
-}
-.ct-email {
-  display: inline-block; font-size: clamp(1rem, 1.8vw, 1.3rem);
-  font-weight: 300; color: var(--white);
-  text-decoration: none; letter-spacing: .02em;
-  border-bottom: 1px solid rgba(200,241,53,.35);
-  padding-bottom: 4px;
-  transition: color .2s, border-color .2s;
-}
-.ct-email:hover { color: var(--lime); border-color: var(--lime); }
-.ct-links {
-  display: flex; justify-content: center;
-  gap: 1rem; flex-wrap: wrap; margin-top: 3rem;
-}
-.ct-link {
-  display: flex; align-items: center; gap: 10px;
-  padding: 12px 24px;
-  border: 1px solid var(--border);
-  color: var(--dim2); text-decoration: none;
-  font-size: .82rem; font-weight: 500; letter-spacing: .04em;
-  transition: border-color .2s, color .2s;
-}
-.ct-link:hover { border-color: rgba(200,241,53,.4); color: var(--lime); }
-.ct-link svg { width: 15px; height: 15px; flex-shrink: 0; }
-
-/* ── LIGHTBOX ── */
-#lightbox {
-  position: fixed; inset: 0; z-index: 1000;
-  background: rgba(0,0,0,0);
-  display: flex; align-items: center; justify-content: center;
-  padding: 5vw;
-  pointer-events: none;
-  transition: background .3s;
-}
-#lightbox.active {
-  background: rgba(0,0,0,.88);
-  pointer-events: all;
-}
-.lb-box {
+/* Gallery Mat Frame — Exact 3:2 aspect ratio, zero edge cropping */
+.work-frame {
+  display: block;
+  padding: 10px;
+  background: var(--mat-bg);
+  border: 1px solid var(--line);
+  transition: border-color 0.3s ease, background-color 0.3s ease;
   position: relative;
-  max-width: 900px; width: 100%;
-  opacity: 0; transform: scale(.94) translateY(18px);
-  transition: opacity .35s ease, transform .35s ease;
 }
-#lightbox.active .lb-box {
-  opacity: 1; transform: scale(1) translateY(0);
+
+.work-card:hover .work-frame,
+.work-card:focus-visible .work-frame,
+.work-card:focus-within .work-frame {
+  border-color: var(--line-strong);
 }
-.lb-img {
-  width: 100%; display: block;
-  max-height: 70vh; object-fit: contain;
-  background: var(--black3);
+
+.work-media {
+  display: block;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+  background: var(--bg-subtle);
 }
-.lb-placeholder {
-  width: 100%; aspect-ratio: 16/10;
-  background: var(--black3);
-  display: flex; align-items: center; justify-content: center;
-  color: var(--dim); font-size: .8rem;
-  letter-spacing: .12em; text-transform: uppercase;
+
+.work-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.65s var(--ease);
 }
-.lb-footer {
-  display: flex; justify-content: space-between; align-items: flex-end;
-  padding: 1.2rem 0 0;
-  border-top: 1px solid var(--border);
+
+.work-card:hover .work-media img {
+  transform: scale(1.028);
+}
+
+.work-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(12, 12, 11, 0) 45%, rgba(12, 12, 11, 0.56) 100%);
+  opacity: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  padding: 1.15rem 1.25rem;
+  transition: opacity 0.32s var(--ease);
+}
+
+.work-card:hover .work-overlay,
+.work-card:focus-visible .work-overlay,
+.work-frame-trigger:focus-visible .work-overlay {
+  opacity: 1;
+}
+
+.work-pill-cta {
+  background: #FAF9F5;
+  color: #121211;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 7px 14px;
+  border-radius: 999px;
+}
+
+.work-pill-reel {
+  background: rgba(14, 14, 13, 0.82);
+  color: #FAF9F5;
+  border: 1px solid rgba(250, 249, 245, 0.24);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  padding: 6px 11px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.work-pill-reel .play-tri {
+  color: #FF5133;
+  font-size: 0.56rem;
+  line-height: 1;
+}
+
+.work-caption {
+  padding-top: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.work-top-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.work-title-group {
+  display: flex;
+  align-items: baseline;
+  gap: 0.7rem;
+}
+
+.work-num {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--accent);
+}
+
+.work-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 1.9vw, 1.65rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  transition: color 0.2s ease;
+}
+
+.work-card:hover .work-title { color: var(--accent); }
+
+.work-year {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--ink-3);
+  flex-shrink: 0;
+}
+
+.work-desc {
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--ink-2);
+  max-width: 54ch;
+}
+
+.work-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.25rem;
+}
+
+.work-tag {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  border: 1px solid var(--line);
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+
+.work-tag.is-metric {
+  color: var(--ink);
+  border-color: var(--line-strong);
+}
+
+/* ── PERSONAL & AI LAB ── */
+.lab-header-bar {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  margin-bottom: 2.25rem;
+}
+
+.lab-intro {
+  font-size: 0.94rem;
+  line-height: 1.68;
+  color: var(--ink-2);
+  max-width: 62ch;
+}
+
+.lab-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.5rem, 2.2vw, 2.15rem);
+}
+
+.lab-grid .work-title {
+  font-size: clamp(1.2rem, 1.55vw, 1.45rem);
+}
+
+.lab-grid .work-desc {
+  font-size: 0.855rem;
+  line-height: 1.62;
+}
+
+.work-card-lab {
+  cursor: pointer;
+  height: 100%;
+}
+
+.work-frame-trigger {
+  display: block;
+  width: 100%;
+  border: none;
+  background: transparent;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+  cursor: pointer;
+}
+
+.work-card-lab .work-caption {
+  flex: 1;
+}
+
+.work-title-btn {
+  border: none;
+  background: transparent;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+  cursor: pointer;
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 1.55vw, 1.45rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  transition: color 0.2s ease;
+}
+
+.work-card-lab:hover .work-title-btn,
+.work-title-btn:hover,
+.work-title-btn:focus-visible {
+  color: var(--accent);
+}
+
+.work-card-lab .work-tags {
+  margin-bottom: 0.45rem;
+}
+
+.lab-card-actions {
+  margin-top: auto;
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--line);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.55rem 0.75rem;
+}
+
+.lab-watch-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid var(--line-strong);
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 0.67rem;
+  font-weight: 500;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  padding: 7px 13px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s var(--ease);
+}
+
+.lab-watch-btn .play-tri {
+  color: var(--accent);
+  font-size: 0.6rem;
+  line-height: 1;
+  transition: color 0.2s ease;
+}
+
+.lab-watch-btn .lab-watch-dur {
+  color: var(--ink-3);
+  padding-left: 7px;
+  border-left: 1px solid var(--line);
+  transition: color 0.2s ease, border-color 0.2s ease, opacity 0.2s ease;
+}
+
+.lab-watch-btn:hover {
+  background: var(--btn-bg);
+  color: var(--btn-ink);
+  border-color: var(--btn-bg);
+  transform: translateY(-1px);
+}
+
+.lab-watch-btn:hover .lab-watch-dur {
+  color: var(--btn-ink);
+  opacity: 0.75;
+  border-left-color: rgba(128, 128, 128, 0.35);
+}
+
+.lab-board-link {
+  border: none;
+  background: transparent;
+  color: var(--ink-3);
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 5px 0;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.lab-board-link:hover {
+  color: var(--ink);
+}
+
+/* ── CLIENT & PROJECT ARCHIVE INDEX ── */
+.archive-intro {
+  font-size: 0.96rem;
+  color: var(--ink-2);
+  max-width: 62ch;
+  margin-bottom: 2.25rem;
+}
+
+.archive-table {
+  border-top: 1px solid var(--line-strong);
+}
+
+.archive-head {
+  display: grid;
+  grid-template-columns: 110px 1.2fr 1.1fr 0.75fr 40px;
+  gap: 1.5rem;
+  padding: 0.9rem 0;
+  border-bottom: 1px solid var(--line);
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.archive-item {
+  border-bottom: 1px solid var(--line);
+}
+
+.archive-trigger {
+  width: 100%;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  display: grid;
+  grid-template-columns: 110px 1.2fr 1.1fr 0.75fr 40px;
+  gap: 1.5rem;
+  align-items: center;
+  padding: 1.35rem 0;
+  transition: background-color 0.2s ease, padding-inline 0.25s var(--ease);
+}
+
+.archive-trigger:hover {
+  background: var(--accent-soft);
+  padding-inline: 12px;
+}
+
+.ar-year {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--ink-3);
+}
+
+.ar-client {
+  font-family: var(--font-display);
+  font-size: 1.18rem;
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  color: var(--ink);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.ar-badge {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  padding: 2px 7px;
+  border-radius: 999px;
+}
+
+.ar-role {
+  font-size: 0.88rem;
+  color: var(--ink-2);
+}
+
+.ar-sector {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.ar-plus {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1px solid var(--line-strong);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  justify-self: end;
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  color: var(--ink-2);
+  transition: transform 0.3s var(--ease), background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.archive-item.open .ar-plus {
+  transform: rotate(45deg);
+  background: var(--btn-bg);
+  color: var(--btn-ink);
+  border-color: var(--btn-bg);
+}
+
+.archive-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.35s var(--ease);
+}
+
+.archive-item.open .archive-panel {
+  grid-template-rows: 1fr;
+}
+
+.archive-panel-inner {
+  overflow: hidden;
+}
+
+.archive-detail {
+  padding: 0.25rem 0 1.6rem calc(110px + 1.5rem);
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 2rem;
+  max-width: 1080px;
+}
+
+.archive-detail p {
+  font-size: 0.9rem;
+  line-height: 1.72;
+  color: var(--ink-2);
+}
+
+.archive-deliverables {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  gap: 0.45rem;
+}
+
+.archive-deliverables span {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  background: var(--bg-subtle);
+  padding: 5px 10px;
+  border-radius: 4px;
+}
+
+.archive-footnote {
+  margin-top: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1.25rem 1.5rem;
+  background: var(--bg-subtle);
+  border: 1px solid var(--line);
+}
+
+.archive-footnote p {
+  font-size: 0.88rem;
+  color: var(--ink-2);
+}
+
+.archive-footnote a {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--ink);
+  border-bottom: 1px solid var(--accent);
+  padding-bottom: 2px;
+  transition: color 0.2s ease;
+}
+
+.archive-footnote a:hover { color: var(--accent); }
+
+/* ── ABOUT & TOOLKIT ── */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: clamp(2.5rem, 6vw, 5.5rem);
+  align-items: start;
+}
+
+.about-lead {
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 2.5vw, 2.15rem);
+  font-weight: 500;
+  line-height: 1.24;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+  margin-bottom: 1.6rem;
+}
+
+.about-lead em {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+}
+
+.about-body p {
+  font-size: 0.96rem;
+  line-height: 1.8;
+  color: var(--ink-2);
+  margin-bottom: 1.1rem;
+}
+
+.about-body strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.edu-block {
+  margin-top: 2.2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.micro-label {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin-bottom: 1rem;
+}
+
+.edu-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.2rem;
+}
+
+.edu-card {
+  padding-left: 1rem;
+  border-left: 2px solid var(--line-strong);
+}
+
+.edu-school {
+  font-family: var(--font-display);
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.edu-major {
+  font-size: 0.84rem;
+  color: var(--ink-2);
   margin-top: 2px;
 }
-.lb-cat {
-  font-size: .62rem; font-weight: 600;
-  letter-spacing: .16em; text-transform: uppercase;
-  color: var(--lime); margin-bottom: .3rem;
-}
-.lb-title {
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 1.8rem; letter-spacing: .04em; color: var(--white);
-}
-.lb-year {
-  font-size: .72rem; color: var(--dim); letter-spacing: .06em;
-  flex-shrink: 0; padding-left: 1.5rem;
-}
-.lb-desc {
-  font-size: .84rem; color: var(--dim2);
-  line-height: 1.78; margin-top: .8rem;
-  padding-top: .8rem;
-  border-top: 1px solid var(--border);
-}
-.lb-close {
-  position: absolute; top: -44px; right: 0;
-  background: none; border: none; cursor: pointer;
-  color: var(--dim2); font-size: 1.4rem;
-  display: flex; align-items: center; gap: 8px;
-  font-size: .72rem; letter-spacing: .12em;
-  text-transform: uppercase; font-family: 'Inter', sans-serif;
-  font-weight: 500; padding: 8px 0;
-  transition: color .2s;
-}
-.lb-close:hover { color: var(--white); }
-.lb-close svg { width: 18px; height: 18px; }
 
-/* ── FOOTER ── */
-footer {
-  padding: 1.6rem 6vw;
-  border-top: 1px solid var(--border);
-  display: flex; justify-content: space-between;
-  align-items: center; flex-wrap: wrap; gap: 1rem;
+.edu-period {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--ink-3);
+  margin-top: 4px;
 }
-footer p { font-size: .72rem; color: rgba(240,235,224,.18); letter-spacing: .06em; }
-footer span { color: var(--lime); }
 
-/* ── REVEAL ANIMATION ── */
-.reveal { opacity: 0; transform: translateY(22px); transition: opacity .65s ease, transform .65s ease; }
-.reveal.in { opacity: 1; transform: translateY(0); }
-.reveal-delay-1 { transition-delay: .1s; }
-.reveal-delay-2 { transition-delay: .2s; }
-.reveal-delay-3 { transition-delay: .3s; }
+/* Metrics + Toolkit Matrix */
+.metrics-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border: 1px solid var(--line);
+  margin-bottom: 2.2rem;
+}
 
-/* ── HAMBURGER ── */
-.nav-burger {
-  display: none;
-  flex-direction: column; justify-content: center; gap: 5px;
-  width: 36px; height: 36px; cursor: pointer;
-  background: none; border: none; padding: 4px;
+.metric-cell {
+  padding: 1.35rem 1.25rem;
+  border-right: 1px solid var(--line);
+  background: var(--bg);
 }
-.nav-burger span {
-  display: block; height: 1.5px; width: 100%;
-  background: var(--white);
-  transition: transform .3s, opacity .3s;
-}
-.nav-burger.open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
-.nav-burger.open span:nth-child(2) { opacity: 0; }
-.nav-burger.open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
 
-/* mobile drawer */
-.nav-drawer {
-  display: none;
-  position: fixed; top: 58px; left: 0; right: 0;
-  background: rgba(8,8,8,0.97);
-  backdrop-filter: blur(20px);
-  border-bottom: 1px solid var(--border);
-  z-index: 199;
-  padding: 1.5rem 6vw 2rem;
-  flex-direction: column; gap: 0;
+.metric-cell:last-child { border-right: none; }
+
+.metric-val {
+  font-family: var(--font-display);
+  font-size: clamp(1.85rem, 3vw, 2.5rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  color: var(--ink);
 }
-.nav-drawer.open { display: flex; }
-.nav-drawer a {
-  color: var(--dim2); text-decoration: none;
-  font-size: .8rem; font-weight: 500;
-  letter-spacing: .12em; text-transform: uppercase;
+
+.metric-val span { color: var(--accent); }
+
+.metric-lbl {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin-top: 0.5rem;
+}
+
+.toolkit-matrix {
+  border-top: 1px solid var(--line);
+}
+
+.tk-row {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 1.2rem;
   padding: 1rem 0;
-  border-bottom: 1px solid var(--border);
-  transition: color .2s;
+  border-bottom: 1px solid var(--line);
+  align-items: baseline;
 }
-.nav-drawer a:last-child { border-bottom: none; padding-bottom: 0; }
-.nav-drawer a:hover { color: var(--lime); }
-.nav-drawer .nd-hire {
-  margin-top: 1.2rem;
-  background: var(--lime); color: #000 !important;
-  font-family: 'Bebas Neue', sans-serif;
-  font-size: 1rem; letter-spacing: .1em;
-  padding: 12px 28px; text-align: center;
-  border-bottom: none !important;
+
+.tk-cat {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.tk-items {
+  font-size: 0.88rem;
+  color: var(--ink);
+  line-height: 1.65;
+}
+
+/* ── EXPERIENCE TIMELINE ── */
+.exp-list {
+  border-top: 1px solid var(--line-strong);
+}
+
+.exp-row {
+  display: grid;
+  grid-template-columns: 64px 190px 1fr auto;
+  gap: 1.5rem 2rem;
+  padding: 2rem 0;
+  border-bottom: 1px solid var(--line);
+  align-items: start;
+  transition: background-color 0.2s ease;
+}
+
+.exp-idx {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--accent);
+  padding-top: 4px;
+}
+
+.exp-period {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--ink-3);
+  line-height: 1.6;
+  padding-top: 3px;
+}
+
+.exp-company {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  line-height: 1.15;
+}
+
+.exp-role {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin: 0.35rem 0 0.75rem;
+}
+
+.exp-desc {
+  font-size: 0.9rem;
+  line-height: 1.72;
+  color: var(--ink-2);
+  max-width: 60ch;
+}
+
+.exp-tag {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  border: 1px solid var(--line-strong);
+  padding: 5px 12px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+/* ── CAPABILITIES / SERVICES (2x2 Architectural Grid) ── */
+.cap-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid var(--line-strong);
+  border-left: 1px solid var(--line);
+}
+
+.cap-card {
+  padding: clamp(1.8rem, 3.2vw, 2.75rem);
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.6rem;
+  transition: background-color 0.25s ease;
+}
+
+.cap-card:hover {
+  background: var(--bg-elevated);
+}
+
+.cap-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
+}
+
+.cap-num {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.1em;
+  color: var(--accent);
+}
+
+.cap-icon {
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink-3);
+}
+
+.cap-icon svg { width: 20px; height: 20px; }
+
+.cap-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2vw, 1.7rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  margin-bottom: 0.7rem;
+}
+
+.cap-desc {
+  font-size: 0.9rem;
+  line-height: 1.72;
+  color: var(--ink-2);
+  max-width: 48ch;
+}
+
+.cap-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.55rem 1rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+}
+
+.cap-list li {
+  font-family: var(--font-mono);
+  font-size: 0.71rem;
+  color: var(--ink-2);
+  padding-left: 14px;
+  position: relative;
+}
+
+.cap-list li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+}
+
+/* ── CONTACT SECTION ── */
+.contact-section {
+  padding: clamp(5rem, 10vw, 8.5rem) 0 clamp(4rem, 7vw, 6rem);
+  border-bottom: 1px solid var(--line);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: clamp(2.5rem, 6vw, 5rem);
+  align-items: end;
+}
+
+.contact-headline {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(2.6rem, 6.2vw, 5.4rem);
+  line-height: 0.98;
+  letter-spacing: -0.04em;
+  color: var(--ink);
+  margin-top: 1rem;
+}
+
+.contact-headline em {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+
+.contact-headline .period { color: var(--accent); }
+
+.contact-note {
+  margin-top: 1.6rem;
+  font-size: 0.98rem;
+  line-height: 1.75;
+  color: var(--ink-2);
+  max-width: 48ch;
+}
+
+.contact-card {
+  border: 1px solid var(--line-strong);
+  background: var(--bg-elevated);
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.email-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.email-address {
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--ink);
+  word-break: break-all;
+  transition: color 0.2s ease;
+}
+
+.email-address:hover { color: var(--accent); }
+
+.copy-btn {
+  border: 1px solid var(--line-strong);
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 7px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.copy-btn:hover,
+.copy-btn.copied {
+  background: var(--btn-bg);
+  color: var(--btn-ink);
+  border-color: var(--btn-bg);
+}
+
+.channel-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.channel-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--line);
+  background: var(--bg);
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 500;
+  transition: border-color 0.2s ease, transform 0.2s var(--ease);
+}
+
+.channel-link:hover {
+  border-color: var(--ink);
+  transform: translateX(3px);
+}
+
+.channel-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.channel-left svg {
+  width: 16px;
+  height: 16px;
+  color: var(--ink-3);
+}
+
+.channel-meta {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--ink-3);
+}
+
+/* ── FOOTER COLOPHON ── */
+.site-footer {
+  padding: 1.75rem 0;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  color: var(--ink-3);
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.footer-links {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.footer-links a {
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: color 0.2s ease;
+}
+
+.footer-links a:hover { color: var(--ink); }
+
+/* ── CASE STUDY MODAL ── */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(10, 10, 9, 0.78);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(12px, 3vw, 36px);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s var(--ease), visibility 0.3s;
+}
+
+.modal-backdrop.open {
+  opacity: 1;
+  visibility: visible;
+}
+
+.modal-sheet {
+  background: var(--bg);
+  color: var(--ink);
+  border: 1px solid var(--line-strong);
+  width: 100%;
+  max-width: 1080px;
+  max-height: 92vh;
+  overflow-y: auto;
+  box-shadow: var(--shadow-lg);
+  transform: translateY(18px) scale(0.985);
+  transition: transform 0.35s var(--ease);
+}
+
+.modal-backdrop.open .modal-sheet {
+  transform: translateY(0) scale(1);
+}
+
+.modal-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+  background: var(--nav-bg);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
+}
+
+.modal-crumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.modal-crumb strong { color: var(--ink); font-weight: 500; }
+
+.modal-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.modal-btn {
+  border: 1px solid var(--line-strong);
+  background: var(--bg-elevated);
+  color: var(--ink);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 7px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.modal-btn:hover {
+  background: var(--btn-bg);
+  color: var(--btn-ink);
+}
+
+.modal-body {
+  padding: clamp(1.25rem, 3vw, 2.25rem);
+}
+
+.modal-stage {
+  background: var(--mat-bg);
+  border: 1px solid var(--line);
+  padding: 10px;
+  margin-bottom: 1.75rem;
+  overflow: auto;
+}
+
+.modal-stage img {
+  width: 100%;
+  height: auto;
+  display: block;
+  cursor: zoom-in;
+  transition: width 0.3s var(--ease);
+}
+
+.modal-stage.zoomed img {
+  width: 155%;
+  max-width: none;
+  cursor: zoom-out;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* Segmented Media Switcher + 9:16 Screening Room Stage */
+.modal-media-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  margin-bottom: 1.15rem;
+}
+
+.media-switcher {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  padding: 3px;
+  background: var(--bg-elevated);
+  gap: 2px;
+}
+
+.media-tab {
+  border: none;
+  background: transparent;
+  color: var(--ink-3);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 7px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.media-tab .play-tri {
+  color: var(--accent);
+  font-size: 0.58rem;
+  line-height: 1;
+}
+
+.media-tab:hover {
+  color: var(--ink);
+}
+
+.media-tab.active {
+  background: var(--btn-bg);
+  color: var(--btn-ink);
+}
+
+.media-tab.active .play-tri {
+  color: #FF5133;
+}
+
+html[data-theme="dark"] .media-tab.active .play-tri {
+  color: #D9381E;
+}
+
+.modal-media-hint {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.modal-video-stage {
+  background: radial-gradient(circle at 26% 50%, #201F1C 0%, #11110F 60%, #0B0B0A 100%);
+  border: 1px solid var(--line-strong);
+  padding: clamp(1.25rem, 2.8vw, 2.15rem) clamp(1.25rem, 3.2vw, 2.5rem);
+  margin-bottom: 1.75rem;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: clamp(1.5rem, 3.2vw, 2.75rem);
+  align-items: center;
+  color: #F4F2EC;
+}
+
+html[data-theme="dark"] .modal-video-stage {
+  background: radial-gradient(circle at 26% 50%, #1B1A17 0%, #0A0A09 62%, #060605 100%);
+  border-color: rgba(242, 239, 233, 0.16);
+}
+
+.screening-player-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #050504;
+  border: 1px solid rgba(244, 242, 236, 0.16);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  justify-self: center;
+  max-width: 100%;
+}
+
+.screening-video {
+  display: block;
+  aspect-ratio: 9 / 16;
+  height: min(60vh, 520px);
+  max-height: 62vh;
+  width: auto;
+  max-width: 100%;
+  background: #050504;
+  object-fit: contain;
+}
+
+.screening-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  min-width: 0;
+}
+
+.screening-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #A8A39A;
+}
+
+.screening-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #FF5133;
+  flex-shrink: 0;
+}
+
+.screening-ep-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 2.1vw, 1.65rem);
+  font-weight: 600;
+  line-height: 1.22;
+  letter-spacing: -0.02em;
+  color: #F4F2EC;
+}
+
+.screening-meta {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  padding: 1rem 0;
+  border-top: 1px solid rgba(244, 242, 236, 0.14);
+  border-bottom: 1px solid rgba(244, 242, 236, 0.14);
+}
+
+.screening-meta-lbl {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #9A958C;
+  margin-bottom: 0.3rem;
+}
+
+.screening-meta-val {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: #F4F2EC;
+  word-break: break-word;
+}
+
+.screening-cta-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.screening-yt-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  text-decoration: none;
+  background: #F4F2EC;
+  color: #121211;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 12px 20px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s var(--ease);
+}
+
+.screening-yt-btn svg {
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+  color: #D9381E;
+  transition: color 0.2s ease;
+}
+
+.screening-yt-btn:hover {
+  background: #D9381E;
+  color: #FAF9F5;
+  transform: translateY(-2px);
+}
+
+.screening-yt-btn:hover svg {
+  color: #FAF9F5;
+}
+
+.screening-note {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  line-height: 1.55;
+  color: #9A958C;
+}
+
+.modal-header-block {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-bottom: 1.4rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.modal-cat {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 0.4rem;
+}
+
+.modal-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 3.5vw, 2.65rem);
+  font-weight: 600;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+
+.modal-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+  padding: 1.35rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.mm-label {
+  font-family: var(--font-mono);
+  font-size: 0.64rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+  margin-bottom: 0.35rem;
+}
+
+.mm-val {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.modal-story {
+  display: grid;
+  grid-template-columns: 1.35fr 0.65fr;
+  gap: 2.25rem;
+  padding: 1.75rem 0;
+}
+
+.modal-story p {
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: var(--ink-2);
+}
+
+.modal-deliv-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.modal-deliv-list li {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--ink);
+  padding-left: 14px;
+  position: relative;
+}
+
+.modal-deliv-list li::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+}
+
+.modal-pager {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-top: 1px solid var(--line);
+  margin-top: 0.5rem;
+}
+
+.pager-btn {
+  background: transparent;
+  border: none;
+  padding: 1.25rem 0.5rem;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  transition: color 0.2s ease;
+}
+
+.pager-btn.prev { text-align: left; border-right: 1px solid var(--line); padding-right: 1.25rem; }
+.pager-btn.next { text-align: right; align-items: flex-end; padding-left: 1.25rem; }
+
+.pager-dir {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-3);
+}
+
+.pager-name {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--ink);
+  transition: color 0.2s ease;
+}
+
+.pager-btn:hover .pager-name { color: var(--accent); }
+
+/* ── SCROLL REVEAL ── */
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.65s var(--ease), transform 0.65s var(--ease);
+}
+
+.reveal.in {
+  opacity: 1;
+  transform: translateY(0);
 }
 
 /* ── RESPONSIVE ── */
-@media (max-width: 960px) {
-  .section { padding: 72px 6vw; }
-  .hero-bottom { grid-template-columns: 1fr; gap: 2rem; }
-  .hero-right { align-items: flex-start; }
-  .hero-btns { justify-content: flex-start; }
-  .hero-tags { justify-content: flex-start; }
-  .about-grid { grid-template-columns: 1fr; gap: 3rem; }
-  .works-grid { grid-template-columns: 1fr 1fr; }
-  .wc-1,.wc-2,.wc-3,.wc-4 { grid-column: auto; }
-  .services-grid { grid-template-columns: 1fr 1fr; }
-  .exp-row { grid-template-columns: 180px 1fr; gap: 1.2rem; }
-  .exp-num { display: none; }
-  .exp-badge { display: none; }
+@media (max-width: 1024px) {
   .nav-links { display: none; }
-  .nav-burger { display: flex; }
+  .nav-cta { display: none; }
+  .nav-burger { display: inline-flex; }
+  .hero-grid { grid-template-columns: 1fr; }
+  .hero-actions-col { align-items: flex-start; }
+  .hero-cta-row { justify-content: flex-start; }
+  .discipline-strip { justify-content: flex-start; }
+  .lab-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .about-grid { grid-template-columns: 1fr; }
+  .contact-grid { grid-template-columns: 1fr; }
+  .exp-row { grid-template-columns: 52px 150px 1fr; }
+  .exp-tag { grid-column: 3; justify-self: start; margin-top: 0.5rem; }
+  .archive-head,
+  .archive-trigger { grid-template-columns: 95px 1.2fr 1fr 36px; }
+  .archive-head span:nth-child(4),
+  .ar-sector { display: none; }
+  .archive-detail { padding-left: 0; grid-template-columns: 1fr; gap: 1rem; }
 }
 
-@media (max-width: 640px) {
-  .section { padding: 44px 5vw; }
-  nav { padding: 0 5vw; }
-  h1 { font-size: clamp(64px, 19vw, 110px); }
-  #hero {
-    min-height: auto;
-    justify-content: flex-start;
-    padding-top: calc(58px + 1.8rem);
-    padding-bottom: 2.5rem;
-  }
-  .hero-avail { margin-bottom: 1rem; }
-  .hero-bottom { padding: 1.2rem 0 0; gap: 1.4rem; margin-top: 1.2rem; }
-
-  /* Works */
+@media (max-width: 768px) {
+  .hero-rail { grid-template-columns: 1fr auto; }
+  .rail-cell.center { display: none; }
   .works-grid { grid-template-columns: 1fr; }
-  .wc-img { aspect-ratio: 4/3 !important; }
-  #works { padding-bottom: 0; }
-  .works-header { padding-top: 44px; }
+  .lab-grid { grid-template-columns: 1fr; }
+  .cap-grid { grid-template-columns: 1fr; }
+  .cap-list { grid-template-columns: 1fr; }
+  .section-header { grid-template-columns: 1fr; gap: 0.45rem; }
+  .section-meta { text-align: left; }
+  .modal-meta-grid { grid-template-columns: repeat(2, 1fr); }
+  .modal-story { grid-template-columns: 1fr; gap: 1.5rem; }
+  .modal-video-stage { grid-template-columns: 1fr; gap: 1.35rem; padding: 1.15rem; }
+  .screening-video { height: min(54vh, 440px); max-height: 56vh; }
+  .screening-meta { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .edu-list { grid-template-columns: 1fr; }
+  .exp-row { grid-template-columns: 1fr; gap: 0.35rem; padding: 1.5rem 0; }
+  .exp-idx { display: none; }
+  .exp-tag { grid-column: auto; }
+  .clients-bar-inner { flex-direction: column; align-items: flex-start; gap: 0.75rem; }
+  .clients-list { justify-content: flex-start; gap: 0.55rem 1.25rem; }
+}
 
-  /* About */
-  .about-grid { gap: 2rem; }
-  .about-quote { margin-top: 1.5rem; padding: 1rem 0; }
-  .tools-label { margin-top: 1.2rem; }
-  .stats-grid { grid-template-columns: 1fr 1fr 1fr; margin-top: 1.5rem; }
-  .stat-cell { padding: 1rem 1rem; }
-  .stat-n { font-size: 2rem; }
+@media (max-width: 560px) {
+  :root { --gutter: 16px; }
+  .nav-inner { gap: 0.5rem; }
+  .brand-mark { gap: 7px; }
+  .brand-name { font-size: 0.8rem; letter-spacing: 0.04em; }
+  .nav-controls { gap: 0.35rem; }
+  .lang-btn { padding: 4px 7px; font-size: 0.62rem; }
+  .theme-btn { width: 32px; height: 32px; }
+  .nav-burger { width: 34px; height: 34px; }
+  .archive-head { display: none; }
+  .archive-trigger {
+    grid-template-columns: 1fr 32px;
+    gap: 0.35rem 1rem;
+    padding: 1.15rem 0;
+  }
+  .ar-year { grid-column: 1; font-size: 0.68rem; }
+  .ar-client { grid-column: 1; font-size: 1.08rem; }
+  .ar-role { grid-column: 1; font-size: 0.82rem; }
+  .ar-plus { grid-column: 2; grid-row: 1 / 4; align-self: center; }
+  .metrics-strip { grid-template-columns: 1fr; }
+  .metric-cell { border-right: none; border-bottom: 1px solid var(--line); }
+  .metric-cell:last-child { border-bottom: none; }
+  .tk-row { grid-template-columns: 1fr; gap: 0.35rem; }
+  .hero-cta-row { width: 100%; gap: 0.6rem; }
+  .hero-cta-row .btn { flex: 1 1 auto; padding: 12px 16px; font-size: 0.83rem; }
+  .reg-mark { display: none; }
+  .modal-topbar { padding: 0.85rem 1rem; }
+  .modal-crumb span.hide-sm { display: none; }
+  .modal-media-bar { margin-bottom: 0.95rem; }
+  .modal-media-hint { display: none; }
+  .media-tab { padding: 6px 12px; font-size: 0.64rem; }
+  .screening-video { height: min(52vh, 420px); max-height: 54vh; }
+  .screening-yt-btn { width: 100%; padding: 11px 16px; font-size: 0.68rem; }
+}
 
-  /* Experience */
-  .exp-row { grid-template-columns: 1fr; gap: .2rem; padding: 1.4rem 0; }
-  .exp-yr { font-size: .68rem; margin-bottom: .2rem; }
-  .exp-co { font-size: 1.2rem; }
-  .section-top { flex-direction: column; align-items: flex-start; gap: .4rem; margin-bottom: 1.8rem; padding-bottom: 1.2rem; }
-  .s-count { display: none; }
-
-  /* Services */
-  .services-grid { grid-template-columns: 1fr; }
-  .svc-card { padding: 1.5rem 1.2rem; }
-  .svc-num { font-size: 3.5rem; margin-bottom: .2rem; }
-
-  /* Contact */
-  .ct-big { font-size: clamp(52px, 16vw, 100px); }
-  #contact { padding-top: 44px; padding-bottom: 44px; }
-  .ct-sub { margin-bottom: 2rem; }
-  .ct-links { flex-direction: column; align-items: stretch; margin-top: 2rem; }
-  .ct-link { justify-content: center; }
-  .ct-email { font-size: clamp(.85rem, 4vw, 1.1rem); word-break: break-all; }
-
-  /* Misc */
-  footer { flex-direction: column; text-align: center; gap: .4rem; }
-  .hero-btns { flex-direction: column; align-items: flex-start; gap: .6rem; }
-  .btn-primary, .btn-secondary { width: 100%; text-align: center; }
-  .s-title { font-size: clamp(36px, 10vw, 60px); }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+  .reveal { opacity: 1; transform: none; }
 }
 </style>
 </head>
 <body>
 
-<!-- ── NAV ── -->
-<nav>
-  <a href="#hero" class="nav-logo">YUSUF.M</a>
-  <ul class="nav-links">
-    <li><a href="#about">About</a></li>
-    <li><a href="#experience">Experience</a></li>
-    <li><a href="#works">Work</a></li>
-    <li><a href="#contact" class="nav-hire">Hire Me</a></li>
-  </ul>
-  <button class="nav-burger" id="burger" aria-label="Menu">
-    <span></span><span></span><span></span>
-  </button>
-</nav>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-<!-- mobile drawer -->
-<div class="nav-drawer" id="drawer">
-  <a href="#about" class="nd-link">About</a>
-  <a href="#experience" class="nd-link">Experience</a>
-  <a href="#works" class="nd-link">Work</a>
-  <a href="#services" class="nd-link">Services</a>
-  <a href="#contact" class="nd-hire">Hire Me</a>
+<!-- ── HEADER / NAV ── -->
+<header class="site-nav">
+  <div class="container nav-inner">
+    <a href="#top" class="brand-mark" aria-label="Yusuf Maulana Home">
+      <span class="brand-square" aria-hidden="true"></span>
+      <span class="brand-name">YUSUF MAULANA</span>
+    </a>
+
+    <nav aria-label="Primary Navigation">
+      <ul class="nav-links">
+        <li><a href="#works" data-i18n="nav.work">Work</a></li>
+        <li><a href="#ai-lab" data-i18n="nav.lab">AI Lab</a></li>
+        <li><a href="#archive" data-i18n="nav.archive">Archive</a></li>
+        <li><a href="#about" data-i18n="nav.about">About</a></li>
+        <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
+        <li><a href="#services" data-i18n="nav.capabilities">Capabilities</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-controls">
+      <div class="lang-toggle" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn active" data-lang-switch="en" aria-pressed="true">EN</button>
+        <button type="button" class="lang-btn" data-lang-switch="id" aria-pressed="false">ID</button>
+      </div>
+
+      <button type="button" class="theme-btn" id="themeToggle" aria-label="Toggle color theme" title="Toggle Light / Dark">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+        </svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+        </svg>
+      </button>
+
+      <a href="#contact" class="nav-cta" data-i18n="nav.cta">Let's Talk ↗</a>
+
+      <button type="button" class="nav-burger" id="navBurger" aria-label="Open Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ── MOBILE DRAWER ── -->
+<div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+  <div class="mobile-drawer-links">
+    <a href="#works"><b data-i18n="nav.work">Work</b><span>01</span></a>
+    <a href="#ai-lab"><b data-i18n="nav.lab">AI Lab</b><span>02</span></a>
+    <a href="#archive"><b data-i18n="nav.archive">Archive</b><span>03</span></a>
+    <a href="#about"><b data-i18n="nav.about">About</b><span>04</span></a>
+    <a href="#experience"><b data-i18n="nav.experience">Experience</b><span>05</span></a>
+    <a href="#services"><b data-i18n="nav.capabilities">Capabilities</b><span>06</span></a>
+    <a href="#contact"><b data-i18n="nav.contact">Contact</b><span>07</span></a>
+  </div>
+  <div class="mobile-drawer-footer">
+    <a href="#contact" class="btn btn-solid" style="width:100%" data-i18n="hero.ctaContact">Start a Project ↗</a>
+    <div class="mobile-drawer-tools">
+      <span style="font-family:var(--font-mono);font-size:0.7rem;color:var(--ink-3);">ysfvisual.my.id</span>
+      <span style="font-family:var(--font-mono);font-size:0.7rem;color:var(--ink-3);">Jakarta, ID</span>
+    </div>
+  </div>
 </div>
 
-<!-- ── HERO ── -->
-<section id="hero">
-  <div class="hero-glow"></div>
-  <div class="hero-bg-word" aria-hidden="true">YUSUF</div>
+<main id="top">
 
-  <div class="hero-inner">
-    <div class="hero-avail">Available for freelance work</div>
-    <h1>
-      GRAPHIC<br/>
-      DESIG<span class="accent">N</span>ER.
-    </h1>
-    <div class="hero-bottom">
-      <p class="hero-desc">
-        Based in Indonesia, I create bold social media visuals, brand identities, and promotional designs that help brands stand out.
+  <!-- ── HERO ── -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-rail">
+        <div class="rail-cell">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span data-i18n="hero.status">Available for Commissions &amp; Full-Time</span>
+        </div>
+        <div class="rail-cell center">
+          <span id="jakartaClock">JAKARTA, ID — --:-- WIB</span>
+        </div>
+        <div class="rail-cell right">
+          <span>EST. 2019 · FOLIO 2026</span>
+        </div>
+      </div>
+
+      <div class="hero-stage">
+        <span class="reg-mark reg-tl" aria-hidden="true"></span>
+        <span class="reg-mark reg-tr" aria-hidden="true"></span>
+
+        <div class="hero-kicker">
+          <span class="accent-bar" aria-hidden="true"></span>
+          <span data-i18n="hero.kicker">Yusuf Maulana — Graphic Designer</span>
+        </div>
+
+        <h1 class="hero-title" data-i18n-html="hero.headline">
+          Visual Identity, Campaign <em>&amp; Print Craft</em> for Bold Brands<span class="period">.</span>
+        </h1>
+
+        <div class="hero-grid">
+          <p class="hero-summary" data-i18n-html="hero.summary">
+            Jakarta-based graphic designer with <strong>5+ years of experience</strong> shaping brand identities, promotional posters, apparel graphics, and broadcast visuals — alongside self-directed AI-assisted 3D &amp; 2D animated series for digital audiences.
+          </p>
+
+          <div class="hero-actions-col">
+            <div class="hero-cta-row">
+              <a href="#works" class="btn btn-solid" data-i18n="hero.ctaWork">Selected Works ↓</a>
+              <a href="#contact" class="btn btn-outline" data-i18n="hero.ctaContact">Start a Project ↗</a>
+            </div>
+            <div class="discipline-strip">
+              <span><b>01</b> <em style="font-style:normal" data-i18n="disc.brand">Brand Identity</em></span>
+              <span><b>02</b> <em style="font-style:normal" data-i18n="disc.poster">Poster &amp; Campaign</em></span>
+              <span><b>03</b> <em style="font-style:normal" data-i18n="disc.apparel">Apparel &amp; Print</em></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="clients-bar">
+      <div class="container clients-bar-inner">
+        <span class="clients-label" data-i18n="hero.clientsLabel">Selected Clients &amp; Collaborations</span>
+        <div class="clients-list">
+          <span class="client-name">Warjonusantara</span>
+          <span class="client-name">Anora Jakarta</span>
+          <span class="client-name">Garuda TV</span>
+          <span class="client-name">Kamengski</span>
+          <span class="client-name">Strong New York</span>
+          <span class="client-name">SMC Group</span>
+          <span class="client-name">Sekilas Kembali</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 01 / SELECTED WORKS ── -->
+  <section id="works" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-index">01 / <span data-i18n="works.kicker">Portfolio</span></span>
+        <h2 class="section-title" data-i18n-html="works.title">Selected <em>Works</em></h2>
+        <span class="section-meta" data-i18n="works.meta">04 Featured Case Boards · 2021–2026</span>
+      </div>
+
+      <div class="works-toolbar">
+        <div class="filter-group" role="tablist" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all">
+            <span data-i18n="filter.all">All Works</span> <span class="count">04</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="campaign">
+            <span data-i18n="filter.campaign">Poster &amp; Campaign</span> <span class="count">03</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="identity">
+            <span data-i18n="filter.identity">Brand &amp; Broadcast</span> <span class="count">02</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="print">
+            <span data-i18n="filter.print">Marketing &amp; Print</span> <span class="count">02</span>
+          </button>
+        </div>
+        <span class="works-hint" data-i18n="works.hint">Click any board to inspect case study ↗</span>
+      </div>
+
+      <div class="works-grid" id="worksGrid">
+        <!-- Populated by JS so EN/ID and Case Study Modal stay 100% synced -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 02 / PERSONAL & AI LAB ── -->
+  <section id="ai-lab" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-index">02 / <span data-i18n="lab.kicker">Original IP</span></span>
+        <h2 class="section-title" data-i18n-html="lab.title">Personal <em>&amp; AI Lab</em></h2>
+        <span class="section-meta" data-i18n="lab.meta">03 Self-Directed Series · 41 Episodes · 2026</span>
+      </div>
+
+      <div class="lab-header-bar reveal">
+        <p class="lab-intro" data-i18n="lab.intro">
+          Self-directed creative R&amp;D exploring AI-assisted art direction, procedural 3D/2D animation pipelines, and interactive web hubs — conceived, directed, and shipped end-to-end.
+        </p>
+        <span class="works-hint" data-i18n="lab.hint">Inspect board or screen 9:16 episodes ↗</span>
+      </div>
+
+      <div class="lab-grid" id="labGrid">
+        <!-- Populated by JS so EN/ID and Case Study Modal stay 100% synced -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 03 / CLIENT ARCHIVE & COLLABORATIONS ── -->
+  <section id="archive" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-index">03 / <span data-i18n="archive.kicker">Index</span></span>
+        <h2 class="section-title" data-i18n-html="archive.title">Client <em>Archive</em></h2>
+        <span class="section-meta" data-i18n="archive.meta">Streetwear · International · Web3 · Print</span>
+      </div>
+
+      <p class="archive-intro reveal" data-i18n="archive.intro">
+        Beyond the commercial case boards and personal AI Lab above, my client practice spans local and international streetwear capsules, bootleg/homage apparel series, outlet photobooth collateral, and digital illustration commissions. Select any row to read the scope.
       </p>
-      <div class="hero-right">
-        <div class="hero-btns">
-          <a href="#works" class="btn-primary">View My Work</a>
-          <a href="#contact" class="btn-secondary">Get In Touch</a>
+
+      <div class="archive-table reveal">
+        <div class="archive-head" aria-hidden="true">
+          <span data-i18n="archive.colYear">Year</span>
+          <span data-i18n="archive.colClient">Client / Project</span>
+          <span data-i18n="archive.colDiscipline">Discipline</span>
+          <span data-i18n="archive.colSector">Sector</span>
+          <span></span>
         </div>
-        <div class="hero-tags">
-          <span class="hero-tag-pill">Social Media Design</span>
-          <span class="hero-tag-pill">Poster Design</span>
-          <span class="hero-tag-pill">Brand Identity</span>
+        <div id="archiveRows"></div>
+      </div>
+
+      <div class="archive-footnote reveal">
+        <p data-i18n="archive.footnote">Looking for the complete 2026 PDF portfolio deck including apparel mockups &amp; full campaign series?</p>
+        <a href="https://wa.me/6285694742301?text=Halo%20Yusuf%2C%20boleh%20minta%20full%20PDF%20portfolio%202026%3F" target="_blank" rel="noopener noreferrer" data-i18n="archive.requestDeck">Request Full PDF Deck ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── 04 / ABOUT & TOOLKIT ── -->
+  <section id="about" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-index">04 / <span data-i18n="about.kicker">Profile</span></span>
+        <h2 class="section-title" data-i18n-html="about.title">Practice <em>&amp; Toolkit</em></h2>
+        <span class="section-meta">Jakarta, Indonesia</span>
+      </div>
+
+      <div class="about-grid">
+        <div class="reveal">
+          <p class="about-lead" data-i18n-html="about.lead">
+            I design visual systems that stop the scroll, hold up in print, and stay <em>unmistakably on-brand</em>.
+          </p>
+          <div class="about-body">
+            <p data-i18n-html="about.p1">
+              I'm <strong>Yusuf Maulana</strong> (also known as Chay), a Jakarta-based Graphic Designer active since 2019 across F&amp;B hospitality, broadcast television, streetwear apparel, and travel marketing.
+            </p>
+            <p data-i18n-html="about.p2">
+              Whether crafting a daily live-music poster for an East Jakarta café, developing program logos for national TV at Garuda TV, or preparing print-ready apparel graphics for streetwear labels, I care about every millimeter — from typography and color hierarchy to final press output.
+            </p>
+            <p data-i18n-html="about.p3">
+              Alongside traditional Adobe craft, I build AI-assisted 3D/2D animation pipelines (Blender, Three.js, Remotion, Python, ElevenLabs) alongside short-form video editing, photography, and aerial drone work to deliver faster, sharper visual storytelling.
+            </p>
+          </div>
+
+          <div class="edu-block">
+            <div class="micro-label" data-i18n="about.eduLabel">Education</div>
+            <div class="edu-list">
+              <div class="edu-card">
+                <div class="edu-school">Universitas Terbuka</div>
+                <div class="edu-major" data-i18n="edu.utMajor">B.A. English Literature</div>
+                <div class="edu-period" data-i18n="edu.utPeriod">Ongoing · Semester 7</div>
+              </div>
+              <div class="edu-card">
+                <div class="edu-school">SMK PGRI 1 Jakarta</div>
+                <div class="edu-major" data-i18n="edu.smkMajor">Multimedia</div>
+                <div class="edu-period">2015 — 2018</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <div class="metrics-strip">
+            <div class="metric-cell">
+              <div class="metric-val">5<span>+</span></div>
+              <div class="metric-lbl" data-i18n="stat.years">Years Active</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-val">10<span>+</span></div>
+              <div class="metric-lbl" data-i18n="stat.brands">Brands &amp; Clients</div>
+            </div>
+            <div class="metric-cell">
+              <div class="metric-val">360<span>°</span></div>
+              <div class="metric-lbl" data-i18n="stat.scope">Print to Digital</div>
+            </div>
+          </div>
+
+          <div class="micro-label" data-i18n="about.toolkitLabel">Software &amp; Craft Matrix</div>
+          <div class="toolkit-matrix">
+            <div class="tk-row">
+              <div class="tk-cat" data-i18n="tk.design">Design &amp; Layout</div>
+              <div class="tk-items">Adobe Illustrator, Adobe Photoshop, Canva</div>
+            </div>
+            <div class="tk-row">
+              <div class="tk-cat" data-i18n="tk.motion">Motion &amp; 3D</div>
+              <div class="tk-items">Adobe After Effects, Premiere Pro, Blender (EEVEE), CapCut, FFmpeg</div>
+            </div>
+            <div class="tk-row">
+              <div class="tk-cat" data-i18n="tk.ai">AI &amp; Creative Dev</div>
+              <div class="tk-items">Claude, ChatGPT, Codex, ElevenLabs, Higgsfield, Nano Banana, Three.js, Remotion, Python</div>
+            </div>
+            <div class="tk-row">
+              <div class="tk-cat" data-i18n="tk.field">Production</div>
+              <div class="tk-items" data-i18n="tk.fieldItems">Print Pre-Press, Photography &amp; Videography, Drone Pilot</div>
+            </div>
+            <div class="tk-row">
+              <div class="tk-cat" data-i18n="tk.lang">Languages</div>
+              <div class="tk-items" data-i18n="tk.langItems">Indonesian (Native), English (Working Proficiency)</div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ── MARQUEE ── -->
-<div class="marquee" aria-hidden="true">
-  <div class="marquee-track">
-    <span class="mq-item">Social Media Design</span><span class="mq-item mq-dot">✦</span>
-    <span class="mq-item">Brand Identity</span><span class="mq-item mq-dot">✦</span>
-    <span class="mq-item">Poster Design</span><span class="mq-item mq-dot">✦</span>
-    <span class="mq-item">Promotional Graphics</span><span class="mq-item mq-dot">✦</span>
-    <span class="mq-item">Art Direction</span><span class="mq-item mq-dot">✦</span>
-    <span class="mq-item">Visual Storytelling</span><span class="mq-item mq-dot">✦</span>
-    <span class="mq-item">Print Design</span><span class="mq-item mq-dot">✦</span>
-    <span class="mq-item">Social Media Design</span><span class="mq-item mq-dot">✦</span>
-    <span class="mq-item">Brand Identity</span><span class="mq-item mq-dot">✦</span>
-    <span class="mq-item">Poster Design</span><span class="mq-item mq-dot">✦</span>
-    <span class="mq-item">Promotional Graphics</span><span class="mq-item mq-dot">✦</span>
-    <span class="mq-item">Art Direction</span><span class="mq-item mq-dot">✦</span>
-    <span class="mq-item">Visual Storytelling</span><span class="mq-item mq-dot">✦</span>
-    <span class="mq-item">Print Design</span><span class="mq-item mq-dot">✦</span>
-  </div>
-</div>
-
-<!-- ── SELECTED WORKS ── -->
-<section id="works">
-  <div class="works-header">
-    <div class="section-top">
-      <div>
-        <div class="s-label">Portfolio</div>
-        <div class="s-title">Selected Works</div>
+  <!-- ── 05 / EXPERIENCE ── -->
+  <section id="experience" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-index">05 / <span data-i18n="exp.kicker">Career</span></span>
+        <h2 class="section-title" data-i18n-html="exp.title">Work <em>Experience</em></h2>
+        <span class="section-meta">2019 — 2026</span>
       </div>
-      <div class="s-count">04</div>
+
+      <div class="exp-list" id="expList"></div>
     </div>
-  </div>
+  </section>
 
-  <div class="works-grid">
-
-    <!-- Card 1 — wide left -->
-    <div class="work-card wc-1 reveal" data-img="warjon.jpg" data-title="Warjon" data-cat="Poster & Promo Design" data-year="2026" data-desc="Poster and promotional design for Warjonusantara, a popular Indonesian F&amp;B chain. Covers event posters, discount promos, seasonal campaigns, and social media visuals — all designed to be bold, eye-catching, and on-brand.">
-      <div class="wc-img-wrap">
-        <img class="wc-img" src="warjon.jpg" alt="Warjon"/>
-        <div class="wc-hover"><span class="wc-hover-label">View Project</span></div>
+  <!-- ── 06 / CAPABILITIES / SERVICES ── -->
+  <section id="services" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-index">06 / <span data-i18n="cap.kicker">Services</span></span>
+        <h2 class="section-title" data-i18n-html="cap.title">Core <em>Capabilities</em></h2>
+        <span class="section-meta" data-i18n="cap.meta">Project-Based &amp; Retainer</span>
       </div>
-      <div class="wc-info">
-        <div class="wc-meta">
-          <div class="wc-cat">Poster & Promo Design</div>
-          <div class="wc-title">Warjon</div>
+
+      <div class="cap-grid" id="capGrid"></div>
+    </div>
+  </section>
+
+  <!-- ── 07 / CONTACT ── -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="reveal">
+          <div class="section-index">07 / <span data-i18n="contact.kicker">Inquiries</span></div>
+          <h2 class="contact-headline" data-i18n-html="contact.headline">
+            Let's build something <em>unmistakable</em><span class="period">.</span>
+          </h2>
+          <p class="contact-note" data-i18n="contact.note">
+            Available for freelance branding, promotional campaigns, poster series, apparel graphics, and full-time graphic design opportunities in Jakarta or remote.
+          </p>
         </div>
-        <div class="wc-year">2026</div>
-      </div>
-    </div>
 
-    <!-- Card 2 — right -->
-    <div class="work-card wc-2 reveal reveal-delay-1" data-img="anora.jpg" data-title="Anora Jakarta" data-cat="Social Media Design" data-year="2024" data-desc="Daily social media content and promotional design for Anora Jakarta, an F&amp;B brand. Work includes event posters, promo flyers, menu visuals, and campaign graphics — designed to drive engagement and keep the brand active across platforms.">
-      <div class="wc-img-wrap">
-        <img class="wc-img" src="anora.jpg" alt="Anora Jakarta"/>
-        <div class="wc-hover"><span class="wc-hover-label">View Project</span></div>
-      </div>
-      <div class="wc-info">
-        <div class="wc-meta">
-          <div class="wc-cat">Social Media Design</div>
-          <div class="wc-title">Anora Jakarta</div>
+        <div class="contact-card reveal">
+          <div class="micro-label" style="margin-bottom:0;" data-i18n="contact.directLabel">Direct Contact</div>
+
+          <div class="email-row">
+            <a href="mailto:yusuf23796@gmail.com" class="email-address">yusuf23796@gmail.com</a>
+            <button type="button" class="copy-btn" id="copyEmailBtn" data-i18n="contact.copy">Copy</button>
+          </div>
+
+          <div class="channel-list">
+            <a href="https://wa.me/6285694742301" target="_blank" rel="noopener noreferrer" class="channel-link">
+              <span class="channel-left">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+                  <path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.117 1.528 5.845L.057 23.882l6.234-1.634A11.944 11.944 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.9 0-3.67-.523-5.184-1.43l-.371-.221-3.844 1.008 1.027-3.745-.242-.386A9.96 9.96 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/>
+                </svg>
+                <span>WhatsApp</span>
+              </span>
+              <span class="channel-meta">+62 856 9474 2301 ↗</span>
+            </a>
+
+            <a href="https://instagram.com/nahkanoff" target="_blank" rel="noopener noreferrer" class="channel-link">
+              <span class="channel-left">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                </svg>
+                <span>Instagram</span>
+              </span>
+              <span class="channel-meta">@nahkanoff ↗</span>
+            </a>
+
+            <a href="mailto:yusuf23796@gmail.com" class="channel-link">
+              <span class="channel-left">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"/>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+                </svg>
+                <span data-i18n="contact.sendEmail">Send Email</span>
+              </span>
+              <span class="channel-meta">mailto ↗</span>
+            </a>
+          </div>
         </div>
-        <div class="wc-year">2024</div>
       </div>
     </div>
+  </section>
 
-    <!-- Card 3 — left bottom -->
-    <div class="work-card wc-3 reveal reveal-delay-1" data-img="nproject.jpg" data-title="nproject" data-cat="Graphic Design & Video" data-year="2023" data-desc="Logo design and visual assets for multiple programs at Garuda TV, including Bantu Sekolah and Adu Cerdas. Also handled video editing and motion graphics to support educational and entertainment content production.">
-      <div class="wc-img-wrap">
-        <img class="wc-img" src="nproject.jpg" alt="nproject"/>
-        <div class="wc-hover"><span class="wc-hover-label">View Project</span></div>
-      </div>
-      <div class="wc-info">
-        <div class="wc-meta">
-          <div class="wc-cat">Graphic Design & Video</div>
-          <div class="wc-title">nproject</div>
-        </div>
-        <div class="wc-year">2023</div>
-      </div>
-    </div>
-
-    <!-- Card 4 — wide right bottom -->
-    <div class="work-card wc-4 reveal reveal-delay-2" data-img="smcgroup.jpg" data-title="SMC Group" data-cat="Marketing Design" data-year="2021" data-desc="Marketing and promotional design for SMC Group, covering travel and umrah packages. Produced print-ready posters, digital ads, and brochures — designed to communicate complex package info clearly while staying visually compelling.">
-      <div class="wc-img-wrap">
-        <img class="wc-img" src="smcgroup.jpg" alt="SMC Group"/>
-        <div class="wc-hover"><span class="wc-hover-label">View Project</span></div>
-      </div>
-      <div class="wc-info">
-        <div class="wc-meta">
-          <div class="wc-cat">Marketing Design</div>
-          <div class="wc-title">SMC Group</div>
-        </div>
-        <div class="wc-year">2021</div>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-<!-- ── ABOUT ── -->
-<section id="about" class="section">
-  <div class="section-top">
-    <div>
-      <div class="s-label">About</div>
-      <div class="s-title">Who I Am</div>
-    </div>
-  </div>
-  <div class="about-grid">
-    <div class="reveal">
-      <div class="about-text">
-        <p>I'm <strong>Yusuf Maulana</strong>, a Graphic Designer based in Jakarta, Indonesia, with over 4 years of experience in branding, apparel design, and social media content.</p>
-        <p>From daily social media visuals and promotional posters to full brand identities — I create designs that aren't just good-looking, they <strong>get results</strong>.</p>
-        <p>I've worked with F&amp;B brands, media companies, fashion labels, and marketing agencies. I understand what makes people stop scrolling — and I know how to design for that moment.</p>
-      </div>
-      <div class="about-quote">
-        <p>"Good design is visible. Great design is felt."</p>
-      </div>
-    </div>
-    <div class="reveal reveal-delay-1">
-      <div class="tools-label">Design Tools</div>
-      <div class="tools-chips">
-        <span class="tc">Illustrator</span>
-        <span class="tc">Photoshop</span>
-        <span class="tc">After Effects</span>
-        <span class="tc">Premiere Pro</span>
-        <span class="tc">CapCut</span>
-        <span class="tc">Canva</span>
-      </div>
-      <div class="tools-label">AI Tools</div>
-      <div class="tools-chips">
-        <span class="tc">ChatGPT</span>
-        <span class="tc">Claude</span>
-        <span class="tc">Higgsfield</span>
-        <span class="tc">Nano Banana</span>
-        <span class="tc">Codex</span>
-      </div>
-      <div class="tools-label">Other Skills</div>
-      <div class="tools-chips">
-        <span class="tc">Photography & Videography</span>
-        <span class="tc">Drone Pilot</span>
-      </div>
-      <div class="stats-grid">
-        <div class="stat-cell"><div class="stat-n">4+</div><div class="stat-l">Years Active</div></div>
-        <div class="stat-cell"><div class="stat-n">5</div><div class="stat-l">Companies</div></div>
-        <div class="stat-cell"><div class="stat-n">6+</div><div class="stat-l">Brands Worked</div></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ── EXPERIENCE ── -->
-<section id="experience" class="section">
-  <div class="section-top">
-    <div>
-      <div class="s-label">Career</div>
-      <div class="s-title">Experience</div>
-    </div>
-    <div class="s-count">5+</div>
-  </div>
-
-  <div class="exp-list">
-    <div class="exp-row reveal">
-      <div class="exp-num">01</div>
-      <div class="exp-yr">Freelance</div>
-      <div>
-        <div class="exp-co">Warjonusantara</div>
-        <div class="exp-role">Freelance Graphic Designer</div>
-        <p class="exp-desc">Freelance design work for Warjonusantara — poster, promotional materials, and visual content for their brand.</p>
-      </div>
-      <div class="exp-badge">Apparel · Freelance</div>
-    </div>
-    <div class="exp-row reveal">
-      <div class="exp-num">02</div>
-      <div class="exp-yr">Mar 2024<br/>Oct 2025</div>
-      <div>
-        <div class="exp-co">Anora Jakarta</div>
-        <div class="exp-role">Graphic Designer</div>
-        <p class="exp-desc">Daily promotional materials for social media, product design (cups, menus, uniforms), and full brand identity development for an F&amp;B brand.</p>
-      </div>
-      <div class="exp-badge">F&amp;B · Branding</div>
-    </div>
-
-    <div class="exp-row reveal">
-      <div class="exp-num">03</div>
-      <div class="exp-yr">Jan 2023<br/>Mar 2024</div>
-      <div>
-        <div class="exp-co">nproject</div>
-        <div class="exp-role">Graphic Designer &amp; Video Editor</div>
-        <p class="exp-desc">Logos and design assets for programs at Garuda TV. Video editing for the "Bantu Sekolah" educational program.</p>
-      </div>
-      <div class="exp-badge">Media · TV</div>
-    </div>
-
-    <div class="exp-row reveal">
-      <div class="exp-num">04</div>
-      <div class="exp-yr">Aug 2021<br/>Oct 2022</div>
-      <div>
-        <div class="exp-co">SMC Group</div>
-        <div class="exp-role">Graphic Designer</div>
-        <p class="exp-desc">Design for company marketing needs covering digital and print formats.</p>
-      </div>
-      <div class="exp-badge">Marketing</div>
-    </div>
-
-    <div class="exp-row reveal">
-      <div class="exp-num">05</div>
-      <div class="exp-yr">May 2019<br/>Mar 2021</div>
-      <div>
-        <div class="exp-co">Sekilas Kembali</div>
-        <div class="exp-role">Graphic Designer</div>
-        <p class="exp-desc">Designs for shirts, pants, tops, and accessories for a local streetwear brand.</p>
-      </div>
-      <div class="exp-badge">Fashion</div>
-    </div>
-  </div>
-</section>
-
-<!-- ── SERVICES ── -->
-<section id="services" class="section">
-  <div class="section-top">
-    <div>
-      <div class="s-label">What I Do</div>
-      <div class="s-title">Services</div>
-    </div>
-  </div>
-  <div class="services-grid">
-
-    <div class="svc-card reveal">
-      <div class="svc-num">01</div>
-      <div class="svc-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-          <rect x="5" y="2" width="14" height="20" rx="2"/>
-          <line x1="12" y1="18" x2="12.01" y2="18"/>
-        </svg>
-      </div>
-      <div class="svc-title">Social Media Design</div>
-      <p class="svc-desc">Scroll-stopping visuals for feeds, stories, and reels. Designed to build engagement and reinforce your brand every single day.</p>
-      <ul class="svc-list">
-        <li>Feed & Stories Templates</li>
-        <li>Reels Cover Design</li>
-        <li>Campaign Graphics</li>
-        <li>Content Calendar Visuals</li>
-      </ul>
-    </div>
-
-    <div class="svc-card reveal reveal-delay-1">
-      <div class="svc-num">02</div>
-      <div class="svc-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 2L9.5 9.5 2 12l7.5 2.5L12 22l2.5-7.5L22 12l-7.5-2.5z"/>
-        </svg>
-      </div>
-      <div class="svc-title">Brand Identity</div>
-      <p class="svc-desc">From logo to full visual system — I build brand identities that are cohesive, memorable, and built to last.</p>
-      <ul class="svc-list">
-        <li>Logo Design</li>
-        <li>Color & Typography System</li>
-        <li>Brand Guidelines</li>
-        <li>Brand Collateral</li>
-      </ul>
-    </div>
-
-    <div class="svc-card reveal reveal-delay-2">
-      <div class="svc-num">03</div>
-      <div class="svc-icon">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5z"/>
-          <polyline points="14 2 14 8 20 8"/>
-          <line x1="8" y1="13" x2="16" y2="13"/>
-          <line x1="8" y1="17" x2="13" y2="17"/>
-        </svg>
-      </div>
-      <div class="svc-title">Poster & Print Design</div>
-      <p class="svc-desc">Bold promotional designs for events, campaigns, and print. Made to grab attention and communicate clearly.</p>
-      <ul class="svc-list">
-        <li>Event Posters</li>
-        <li>Promotional Flyers</li>
-        <li>Merchandise Design</li>
-        <li>Print-Ready Files</li>
-      </ul>
-    </div>
-
-  </div>
-</section>
-
-<!-- ── CONTACT ── -->
-<section id="contact" class="section">
-  <div class="s-label" style="display:flex;justify-content:center;margin-bottom:1.2rem">Let's Talk</div>
-  <div class="ct-big">GOT A<br/>PROJECT<span class="accent">?</span></div>
-  <p class="ct-sub">Open for branding, social media, poster, and design work. Let's make something worth looking at.</p>
-  <a href="mailto:yusuf23796@gmail.com" class="ct-email">yusuf23796@gmail.com</a>
-  <div class="ct-links">
-    <a href="mailto:yusuf23796@gmail.com" class="ct-link">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-        <rect x="2" y="4" width="20" height="16" rx="2"/>
-        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
-      </svg>
-      yusuf23796@gmail.com
-    </a>
-    <a href="https://wa.me/6285694742301" target="_blank" class="ct-link">
-      <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
-        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
-        <path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.554 4.117 1.528 5.845L.057 23.882l6.234-1.634A11.944 11.944 0 0 0 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.9 0-3.67-.523-5.184-1.43l-.371-.221-3.844 1.008 1.027-3.745-.242-.386A9.96 9.96 0 0 1 2 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/>
-      </svg>
-      +62 856 9474 2301
-    </a>
-    <a href="https://instagram.com/nahkanoff" target="_blank" class="ct-link">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
-        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
-        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
-      </svg>
-      @nahkanoff
-    </a>
-  </div>
-</section>
-
-<!-- ── LIGHTBOX ── -->
-<div id="lightbox">
-  <div class="lb-box">
-    <button class="lb-close" id="lb-close">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
-        <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
-      </svg>
-      Close
-    </button>
-    <img class="lb-img" id="lb-img" src="" alt="" style="display:none"/>
-    <div class="lb-placeholder" id="lb-placeholder">No image yet</div>
-    <div class="lb-footer">
-      <div>
-        <div class="lb-cat" id="lb-cat"></div>
-        <div class="lb-title" id="lb-title"></div>
-      </div>
-      <div class="lb-year" id="lb-year"></div>
-    </div>
-    <p class="lb-desc" id="lb-desc"></p>
-  </div>
-</div>
+</main>
 
 <!-- ── FOOTER ── -->
-<footer>
-  <p>© 2026 <span>YUSUF.M</span>. All rights reserved.</p>
-  <p>Jakarta, Indonesia &nbsp;·&nbsp; Graphic Designer</p>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div>© 2026 YUSUF MAULANA — <span style="color:var(--ink)">ysfvisual.my.id</span></div>
+    <div class="footer-links">
+      <span>Jakarta, Indonesia</span>
+      <a href="#top" data-i18n="footer.top">Back to Top ↑</a>
+    </div>
+  </div>
 </footer>
 
+<!-- ── CASE STUDY MODAL ── -->
+<div class="modal-backdrop" id="caseModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+  <div class="modal-sheet" id="modalSheet">
+    <div class="modal-topbar">
+      <div class="modal-crumb">
+        <span id="modalCounter">01 / 04</span>
+        <span class="hide-sm">·</span>
+        <strong id="modalCrumbTitle" class="hide-sm">Warjonusantara</strong>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="modal-btn" id="modalZoomBtn">Zoom +</button>
+        <button type="button" class="modal-btn" id="modalCloseBtn" aria-label="Close case study">ESC ×</button>
+      </div>
+    </div>
+
+    <div class="modal-body">
+      <div class="modal-media-bar" id="modalMediaBar" hidden>
+        <div class="media-switcher" role="tablist" aria-label="Case study media view">
+          <button type="button" class="media-tab active" id="modalTabBoard" role="tab" aria-selected="true" data-media-tab="board" data-i18n="modal.tabBoard">Board</button>
+          <button type="button" class="media-tab" id="modalTabVideo" role="tab" aria-selected="false" data-media-tab="video">
+            <span class="play-tri" aria-hidden="true">▶</span>
+            <span data-i18n="modal.tabVideo">Watch Video</span>
+          </button>
+        </div>
+        <span class="modal-media-hint" data-i18n="modal.screeningMeta">Screening Room · 9:16</span>
+      </div>
+
+      <div class="modal-stage" id="modalStage">
+        <img id="modalImg" src="" alt=""/>
+      </div>
+
+      <div class="modal-video-stage" id="modalVideoStage" hidden>
+        <div class="screening-player-wrap">
+          <video id="modalVideo" class="screening-video" controls playsinline preload="none">
+            <source id="modalVideoSource" type="video/mp4"/>
+          </video>
+        </div>
+        <div class="screening-card">
+          <div class="screening-kicker">
+            <span class="screening-dot" aria-hidden="true"></span>
+            <span data-i18n="modal.screeningKicker">Featured Episode Screening</span>
+          </div>
+          <h4 class="screening-ep-title" id="modalVideoTitle"></h4>
+          <div class="screening-meta">
+            <div>
+              <div class="screening-meta-lbl" data-i18n="modal.videoFormatLabel">Format</div>
+              <div class="screening-meta-val" data-i18n="modal.videoFormatVal">9:16 Vertical Short</div>
+            </div>
+            <div>
+              <div class="screening-meta-lbl" data-i18n="modal.videoDurationLabel">Duration</div>
+              <div class="screening-meta-val" id="modalVideoDur"></div>
+            </div>
+            <div>
+              <div class="screening-meta-lbl" data-i18n="modal.videoChannelLabel">Channel</div>
+              <div class="screening-meta-val" id="modalVideoChannel"></div>
+            </div>
+          </div>
+          <div class="screening-cta-group">
+            <a id="modalYtLink" class="screening-yt-btn" href="#" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+              </svg>
+              <span data-i18n="modal.watchYoutube">Watch on YouTube Shorts ↗</span>
+            </a>
+            <p class="screening-note" data-i18n="modal.videoNote">HD compressed screening copy — full series on YouTube.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-header-block">
+        <div>
+          <div class="modal-cat" id="modalCat"></div>
+          <h3 class="modal-title" id="modalTitle"></h3>
+        </div>
+      </div>
+
+      <div class="modal-meta-grid">
+        <div>
+          <div class="mm-label" data-i18n="modal.role">Role</div>
+          <div class="mm-val" id="modalRole"></div>
+        </div>
+        <div>
+          <div class="mm-label" data-i18n="modal.year">Year</div>
+          <div class="mm-val" id="modalYear"></div>
+        </div>
+        <div>
+          <div class="mm-label" id="modalSectorLabel" data-i18n="modal.sector">Sector</div>
+          <div class="mm-val" id="modalSector"></div>
+        </div>
+        <div>
+          <div class="mm-label" id="modalToolsLabel" data-i18n="modal.tools">Tools</div>
+          <div class="mm-val" id="modalTools"></div>
+        </div>
+      </div>
+
+      <div class="modal-story">
+        <div>
+          <div class="micro-label" data-i18n="modal.overview">Project Overview</div>
+          <p id="modalOverview"></p>
+        </div>
+        <div>
+          <div class="micro-label" data-i18n="modal.deliverables">Deliverables</div>
+          <ul class="modal-deliv-list" id="modalDeliv"></ul>
+        </div>
+      </div>
+
+      <div class="modal-pager">
+        <button type="button" class="pager-btn prev" id="modalPrevBtn">
+          <span class="pager-dir" data-i18n="modal.prev">← Previous Project</span>
+          <span class="pager-name" id="modalPrevName"></span>
+        </button>
+        <button type="button" class="pager-btn next" id="modalNextBtn">
+          <span class="pager-dir" data-i18n="modal.next">Next Project →</span>
+          <span class="pager-name" id="modalNextName"></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
 <script>
-  // Scroll reveal
-  const io = new IntersectionObserver(entries => {
-    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); });
-  }, { threshold: 0.08 });
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+(function () {
+  'use strict';
 
-  // Lightbox
-  const lb = document.getElementById('lightbox');
-  const lbImg = document.getElementById('lb-img');
-  const lbPh = document.getElementById('lb-placeholder');
-  const lbCat = document.getElementById('lb-cat');
-  const lbTitle = document.getElementById('lb-title');
-  const lbYear = document.getElementById('lb-year');
-  const lbDesc = document.getElementById('lb-desc');
+  /* ── BILINGUAL UI DICTIONARY ── */
+  const I18N = {
+    en: {
+      'page.title': 'Yusuf Maulana — Graphic Designer',
+      'nav.work': 'Work',
+      'nav.lab': 'AI Lab',
+      'nav.archive': 'Archive',
+      'nav.about': 'About',
+      'nav.experience': 'Experience',
+      'nav.capabilities': 'Capabilities',
+      'nav.contact': 'Contact',
+      'nav.cta': "Let's Talk ↗",
+      'hero.status': 'Available for Commissions & Full-Time',
+      'hero.kicker': 'Yusuf Maulana — Graphic Designer',
+      'hero.headline': 'Visual Identity, Campaign <em>&amp; Print Craft</em> for Bold Brands<span class="period">.</span>',
+      'hero.summary': 'Jakarta-based graphic designer with <strong>5+ years of experience</strong> shaping brand identities, promotional posters, apparel graphics, and broadcast visuals — alongside self-directed AI-assisted 3D &amp; 2D animated series for digital audiences.',
+      'hero.ctaWork': 'Selected Works ↓',
+      'hero.ctaContact': 'Start a Project ↗',
+      'hero.clientsLabel': 'Selected Clients & Collaborations',
+      'disc.brand': 'Brand Identity',
+      'disc.poster': 'Poster & Campaign',
+      'disc.apparel': 'Apparel & Print',
+      'works.kicker': 'Portfolio',
+      'works.title': 'Selected <em>Works</em>',
+      'works.meta': '04 Featured Case Boards · 2021–2026',
+      'works.hint': 'Click any board to inspect case study ↗',
+      'works.viewCase': 'Inspect Board ↗',
+      'lab.kicker': 'Original IP',
+      'lab.title': 'Personal <em>&amp; AI Lab</em>',
+      'lab.meta': '03 Self-Directed Series · 41 Episodes · 2026',
+      'lab.intro': 'Self-directed creative R&D exploring AI-assisted art direction, procedural 3D/2D animation pipelines, and interactive web hubs — conceived, directed, and shipped end-to-end.',
+      'lab.hint': 'Inspect board or screen 9:16 episodes ↗',
+      'lab.watchVideo': 'Watch Video',
+      'filter.all': 'All Works',
+      'filter.campaign': 'Poster & Campaign',
+      'filter.identity': 'Brand & Broadcast',
+      'filter.print': 'Marketing & Print',
+      'archive.kicker': 'Index',
+      'archive.title': 'Client <em>Archive</em>',
+      'archive.meta': 'Streetwear · International · Web3 · Print',
+      'archive.intro': 'Beyond the commercial case boards and personal AI Lab above, my client practice spans local and international streetwear capsules, bootleg/homage apparel series, outlet photobooth collateral, and digital illustration commissions. Select any row to read the scope.',
+      'archive.colYear': 'Year',
+      'archive.colClient': 'Client / Project',
+      'archive.colDiscipline': 'Discipline',
+      'archive.colSector': 'Sector',
+      'archive.footnote': 'Looking for the complete 2026 PDF portfolio deck including apparel mockups & full campaign series?',
+      'archive.requestDeck': 'Request Full PDF Deck ↗',
+      'about.kicker': 'Profile',
+      'about.title': 'Practice <em>&amp; Toolkit</em>',
+      'about.lead': 'I design visual systems that stop the scroll, hold up in print, and stay <em>unmistakably on-brand</em>.',
+      'about.p1': "I'm <strong>Yusuf Maulana</strong> (also known as Chay), a Jakarta-based Graphic Designer active since 2019 across F&amp;B hospitality, broadcast television, streetwear apparel, and travel marketing.",
+      'about.p2': 'Whether crafting a daily live-music poster for an East Jakarta café, developing program logos for national TV at Garuda TV, or preparing print-ready apparel graphics for streetwear labels, I care about every millimeter — from typography and color hierarchy to final press output.',
+      'about.p3': 'Alongside traditional Adobe craft, I build AI-assisted 3D/2D animation pipelines (Blender, Three.js, Remotion, Python, ElevenLabs) alongside short-form video editing, photography, and aerial drone work to deliver faster, sharper visual storytelling.',
+      'about.eduLabel': 'Education',
+      'edu.utMajor': 'B.A. English Literature',
+      'edu.utPeriod': 'Ongoing · Semester 7',
+      'edu.smkMajor': 'Multimedia',
+      'stat.years': 'Years Active',
+      'stat.brands': 'Brands & Clients',
+      'stat.scope': 'Print to Digital',
+      'about.toolkitLabel': 'Software & Craft Matrix',
+      'tk.design': 'Design & Layout',
+      'tk.motion': 'Motion & 3D',
+      'tk.ai': 'AI & Creative Dev',
+      'tk.field': 'Production',
+      'tk.fieldItems': 'Print Pre-Press, Photography & Videography, Drone Pilot',
+      'tk.lang': 'Languages',
+      'tk.langItems': 'Indonesian (Native), English (Working Proficiency)',
+      'exp.kicker': 'Career',
+      'exp.title': 'Work <em>Experience</em>',
+      'cap.kicker': 'Services',
+      'cap.title': 'Core <em>Capabilities</em>',
+      'cap.meta': 'Project-Based & Retainer',
+      'contact.kicker': 'Inquiries',
+      'contact.headline': "Let's build something <em>unmistakable</em><span class=\"period\">.</span>",
+      'contact.note': 'Available for freelance branding, promotional campaigns, poster series, apparel graphics, and full-time graphic design opportunities in Jakarta or remote.',
+      'contact.directLabel': 'Direct Contact',
+      'contact.copy': 'Copy',
+      'contact.copied': 'Copied ✓',
+      'contact.sendEmail': 'Send Email',
+      'footer.top': 'Back to Top ↑',
+      'modal.role': 'Role',
+      'modal.year': 'Year',
+      'modal.sector': 'Sector',
+      'modal.format': 'Format',
+      'modal.tools': 'Tools',
+      'modal.stack': 'AI & Stack',
+      'modal.overview': 'Project Overview',
+      'modal.deliverables': 'Deliverables',
+      'modal.prev': '← Previous Project',
+      'modal.next': 'Next Project →',
+      'modal.zoomIn': 'Zoom +',
+      'modal.zoomOut': 'Reset Zoom',
+      'modal.tabBoard': 'Board',
+      'modal.tabVideo': 'Watch Video',
+      'modal.screeningMeta': 'Screening Room · 9:16',
+      'modal.screeningKicker': 'Featured Episode Screening',
+      'modal.videoFormatLabel': 'Format',
+      'modal.videoFormatVal': '9:16 Vertical Short',
+      'modal.videoDurationLabel': 'Duration',
+      'modal.videoChannelLabel': 'Channel',
+      'modal.watchYoutube': 'Watch on YouTube Shorts ↗',
+      'modal.videoNote': 'HD compressed screening copy — full series on YouTube.'
+    },
+    id: {
+      'page.title': 'Yusuf Maulana — Desainer Grafis',
+      'nav.work': 'Karya',
+      'nav.lab': 'Lab AI',
+      'nav.archive': 'Arsip',
+      'nav.about': 'Profil',
+      'nav.experience': 'Pengalaman',
+      'nav.capabilities': 'Layanan',
+      'nav.contact': 'Kontak',
+      'nav.cta': 'Hubungi ↗',
+      'hero.status': 'Terbuka untuk Freelance & Full-Time',
+      'hero.kicker': 'Yusuf Maulana — Desainer Grafis',
+      'hero.headline': 'Identitas Visual, Kampanye <em>&amp; Karya Cetak</em> untuk Brand Berkarakter<span class="period">.</span>',
+      'hero.summary': 'Desainer grafis berbasis di Jakarta dengan <strong>pengalaman 5+ tahun</strong> merancang identitas brand, poster promosi, grafis apparel, dan aset siaran TV — serta menyutradarai serial animasi 3D &amp; 2D berbantuan AI secara mandiri.',
+      'hero.ctaWork': 'Lihat Karya Pilihan ↓',
+      'hero.ctaContact': 'Mulai Proyek ↗',
+      'hero.clientsLabel': 'Klien & Kolaborasi Pilihan',
+      'disc.brand': 'Identitas Brand',
+      'disc.poster': 'Poster & Kampanye',
+      'disc.apparel': 'Apparel & Cetak',
+      'works.kicker': 'Portofolio',
+      'works.title': 'Karya <em>Pilihan</em>',
+      'works.meta': '04 Board Karya Utama · 2021–2026',
+      'works.hint': 'Klik board mana saja untuk detail studi kasus ↗',
+      'works.viewCase': 'Lihat Detail ↗',
+      'lab.kicker': 'IP Orisinal',
+      'lab.title': 'Lab AI <em>&amp; Proyek Pribadi</em>',
+      'lab.meta': '03 Serial Mandiri · 41 Episode · 2026',
+      'lab.intro': 'Eksplorasi R&D kreatif mandiri yang memadukan pengarah seni berbantuan AI, pipeline animasi 3D/2D prosedural, serta portal web interaktif — digagas, disutradarai, dan diproduksi penuh secara mandiri.',
+      'lab.hint': 'Lihat board atau tonton episode 9:16 ↗',
+      'lab.watchVideo': 'Tonton Video',
+      'filter.all': 'Semua Karya',
+      'filter.campaign': 'Poster & Kampanye',
+      'filter.identity': 'Brand & Broadcast',
+      'filter.print': 'Marketing & Cetak',
+      'archive.kicker': 'Indeks',
+      'archive.title': 'Arsip <em>Klien</em>',
+      'archive.meta': 'Streetwear · Internasional · Web3 · Cetak',
+      'archive.intro': 'Di luar board karya komersial dan Lab AI di atas, pengalaman klien saya mencakup kolaborasi streetwear lokal dan internasional, seri homage tee, frame photobooth outlet, hingga komisi ilustrasi digital. Klik baris mana saja untuk melihat detail proyek.',
+      'archive.colYear': 'Tahun',
+      'archive.colClient': 'Klien / Proyek',
+      'archive.colDiscipline': 'Disiplin',
+      'archive.colSector': 'Sektor',
+      'archive.footnote': 'Ingin melihat deck PDF portofolio 2026 lengkap termasuk mockup apparel & seri kampanye lainnya?',
+      'archive.requestDeck': 'Minta Deck PDF Lengkap ↗',
+      'about.kicker': 'Profil',
+      'about.title': 'Praktik <em>&amp; Perangkat</em>',
+      'about.lead': 'Saya merancang sistem visual yang menghentikan scroll, tajam saat dicetak, dan tetap <em>konsisten dengan karakter brand</em>.',
+      'about.p1': 'Saya <strong>Yusuf Maulana</strong> (akrab dipanggil Chay), Desainer Grafis berbasis di Jakarta yang aktif sejak 2019 di industri F&amp;B, media televisi, brand streetwear, dan pemasaran travel.',
+      'about.p2': 'Mulai dari poster acara musik harian untuk kafe di Jakarta Timur, perancangan logo program di Garuda TV, hingga file siap cetak untuk apparel streetwear — saya memperhatikan setiap detail, dari hierarki tipografi hingga hasil akhir produksi cetak.',
+      'about.p3': 'Selain keahlian Adobe klasik, saya mengembangkan pipeline animasi 3D/2D berbantuan AI (Blender, Three.js, Remotion, Python, ElevenLabs) bersama video editing, fotografi, dan operasional drone untuk menghadirkan storytelling visual yang lebih cepat dan tajam.',
+      'about.eduLabel': 'Pendidikan',
+      'edu.utMajor': 'S1 Sastra Inggris',
+      'edu.utPeriod': 'Sedang Berjalan · Semester 7',
+      'edu.smkMajor': 'Multimedia',
+      'stat.years': 'Tahun Aktif',
+      'stat.brands': 'Brand & Klien',
+      'stat.scope': 'Cetak ke Digital',
+      'about.toolkitLabel': 'Perangkat & Keahlian',
+      'tk.design': 'Desain & Tata Letak',
+      'tk.motion': 'Motion & 3D',
+      'tk.ai': 'AI & Kode Kreatif',
+      'tk.field': 'Produksi',
+      'tk.fieldItems': 'Pra-Cetak (Pre-Press), Fotografi & Videografi, Pilot Drone',
+      'tk.lang': 'Bahasa',
+      'tk.langItems': 'Bahasa Indonesia (Mahir), Bahasa Inggris (Menengah)',
+      'exp.kicker': 'Karier',
+      'exp.title': 'Pengalaman <em>Kerja</em>',
+      'cap.kicker': 'Layanan',
+      'cap.title': 'Kapabilitas <em>Utama</em>',
+      'cap.meta': 'Per Proyek & Retainer',
+      'contact.kicker': 'Kolaborasi',
+      'contact.headline': 'Mari buat karya yang <em>sulit dilupakan</em><span class="period">.</span>',
+      'contact.note': 'Tersedia untuk proyek freelance branding, kampanye promosi, seri poster, grafis apparel, serta peluang full-time Graphic Designer di Jakarta maupun remote.',
+      'contact.directLabel': 'Kontak Langsung',
+      'contact.copy': 'Salin',
+      'contact.copied': 'Tersalin ✓',
+      'contact.sendEmail': 'Kirim Email',
+      'footer.top': 'Kembali ke Atas ↑',
+      'modal.role': 'Peran',
+      'modal.year': 'Tahun',
+      'modal.sector': 'Sektor',
+      'modal.format': 'Format',
+      'modal.tools': 'Perangkat',
+      'modal.stack': 'AI & Pipeline',
+      'modal.overview': 'Ringkasan Proyek',
+      'modal.deliverables': 'Output Desain',
+      'modal.prev': '← Proyek Sebelumnya',
+      'modal.next': 'Proyek Berikutnya →',
+      'modal.zoomIn': 'Perbesar +',
+      'modal.zoomOut': 'Reset Zoom',
+      'modal.tabBoard': 'Board',
+      'modal.tabVideo': 'Tonton Video',
+      'modal.screeningMeta': 'Ruang Tayang · 9:16',
+      'modal.screeningKicker': 'Penayangan Episode Pilihan',
+      'modal.videoFormatLabel': 'Format',
+      'modal.videoFormatVal': 'Short Vertikal 9:16',
+      'modal.videoDurationLabel': 'Durasi',
+      'modal.videoChannelLabel': 'Kanal',
+      'modal.watchYoutube': 'Tonton di YouTube Shorts ↗',
+      'modal.videoNote': 'Salinan tayang terkompresi HD — serial lengkap di YouTube.'
+    }
+  };
 
-  function openLightbox(card) {
-    const img = card.dataset.img;
-    lbCat.textContent = card.dataset.cat;
-    lbTitle.textContent = card.dataset.title;
-    lbYear.textContent = card.dataset.year;
-    lbDesc.textContent = card.dataset.desc || '';
+  /* ── FEATURED WORKS DATA (EXACT 3:2 BOARDS) ── */
+  const WORKS = [
+    {
+      id: 'warjon',
+      num: '01',
+      img: 'warjon.jpg',
+      title: 'Warjonusantara',
+      year: '2026',
+      filters: ['campaign', 'print'],
+      tools: 'Illustrator, Photoshop',
+      en: {
+        cat: 'Poster & Promotional Campaign',
+        summary: 'High-energy promotional posters, student discounts, community events, and outlet visuals for a fast-growing Indonesian F&B chain.',
+        role: 'Freelance Graphic Designer',
+        sector: 'F&B Chain',
+        tags: ['Poster Design', 'F&B Promo', 'Social Media'],
+        overview: 'Responsible for end-to-end social media and promotional visuals for Warjonusantara across multiple outlets. The visual direction leans into bold display typography, punchy red-yellow-green color blocking, appetizing food cut-outs, and playful retro-diner motifs — engineered to drive immediate walk-in promos, student discounts, community nights, and stand-up comedy events.',
+        deliverables: [
+          'Seasonal & Discount Promo Posters',
+          'Event Flyers (Warjon Tawa Sutra, Community Nights)',
+          'Student & Ojol Campaign Graphics',
+          'In-Store Photobooth Promo & Multi-Branch Rollouts'
+        ]
+      },
+      id: {
+        cat: 'Poster & Kampanye Promosi',
+        summary: 'Seri poster promosi berenergi tinggi, promo pelajar, acara komunitas, dan visual outlet untuk jaringan F&B Indonesia.',
+        role: 'Freelance Graphic Designer',
+        sector: 'Jaringan F&B',
+        tags: ['Desain Poster', 'Promo F&B', 'Media Sosial'],
+        overview: 'Bertanggung jawab penuh atas materi promosi dan visual media sosial Warjonusantara di berbagai cabang. Arah visualnya memadukan tipografi display yang lantang, komposisi warna merah-kuning-hijau yang kontras, serta pengolahan foto menu yang menggugah — dirancang untuk mendorong promo harian, diskon pelajar, kampanye komunitas, hingga acara hiburan outlet.',
+        deliverables: [
+          'Poster Promo Diskon & Menu Musiman',
+          'Flyer Event (Warjon Tawa Sutra, Acara Komunitas)',
+          'Materi Kampanye Pelajar & Komunitas Ojol',
+          'Visual Promosi Photobooth Multi-Cabang'
+        ]
+      }
+    },
+    {
+      id: 'anora',
+      num: '02',
+      img: 'anora.jpg',
+      title: 'Anora Jakarta',
+      year: '2024–2025',
+      filters: ['campaign', 'identity'],
+      tools: 'Photoshop, Illustrator',
+      en: {
+        cat: 'Hospitality Branding & Event Posters',
+        summary: 'Daily live-music posters (including Barasuara showcase), F&B promo flyers, and café brand touchpoints for Anora Jakarta.',
+        role: 'In-House Graphic Designer',
+        sector: 'F&B · Café & Live Music',
+        tags: ['Event Posters', 'Brand Identity', 'Social Media'],
+        overview: 'Served as the dedicated graphic designer for Anora Jakarta (Pondok Bambu). Balanced two distinct visual moods under one coherent café brand: atmospheric concert and nightlife posters (such as Alternative Jakarta ft. Barasuara and Halloween showcases) alongside crisp daytime F&B promos for breakfast, lunch, and WFC coffee offers — extending into physical brand collateral including cups, menus, uniforms, and staff ID cards.',
+        deliverables: [
+          'Daily Live Music & Concert Posters (IG Feed & Banner)',
+          'Breakfast, Lunch & WFC Promo Series',
+          'Café Brand Collateral (Cups, Menus, Uniforms, ID Cards)',
+          'Print-Ready Banner & Venue Production Files'
+        ]
+      },
+      id: {
+        cat: 'Branding Kafe & Poster Event',
+        summary: 'Poster acara musik harian (termasuk showcase Barasuara), materi promo F&B, serta identitas fisik kafe untuk Anora Jakarta.',
+        role: 'In-House Graphic Designer',
+        sector: 'F&B · Kafe & Live Music',
+        tags: ['Poster Event', 'Identitas Brand', 'Media Sosial'],
+        overview: 'Menangani seluruh kebutuhan desain grafis Anora Jakarta (Pondok Bambu). Menyeimbangkan dua karakter visual dalam satu identitas kafe yang utuh: poster konser dan acara malam yang atmosferik (seperti Alternative Jakarta bersama Barasuara & acara Halloween) serta promo harian untuk sarapan, makan siang, dan kopi WFC — hingga materi cetak identitas kafe seperti cup, menu, seragam, dan ID card.',
+        deliverables: [
+          'Poster Harian Live Music & Konser (Feed & Banner)',
+          'Seri Promo Breakfast, Lunch & Free Americano WFC',
+          'Identitas Fisik Kafe (Cup, Menu, Seragam, ID Card)',
+          'File Produksi Siap Cetak & Spanduk Venue'
+        ]
+      }
+    },
+    {
+      id: 'nproject',
+      num: '03',
+      img: 'nproject.jpg',
+      title: 'nproject — Garuda TV',
+      year: '2023–2024',
+      filters: ['identity'],
+      tools: 'Illustrator, Photoshop, Premiere Pro',
+      en: {
+        cat: 'Broadcast Identity & Program Graphics',
+        summary: 'Custom program logos, emblem design, promotional posters, and campaign video editing for national television shows at Garuda TV.',
+        role: 'Graphic Designer & Video Editor',
+        sector: 'Broadcast · National TV',
+        tags: ['Logo Design', 'Broadcast Assets', 'Video Editing'],
+        overview: 'Created distinctive visual identities and broadcast-ready program marks at nproject for multiple Garuda TV educational and quiz shows — including "Kotak Inspirasi: Bantu Sekolah", "Jelajah Ilmu Pengetahuan", and "Adu Cerdas". Handled the complete pipeline from playful hand-crafted logotypes and academic heraldic emblems to social media posters, print deliverables, and campaign video editing.',
+        deliverables: [
+          'Program Logos (Bantu Sekolah, Adu Cerdas)',
+          'Heraldic Emblem (Jelajah Ilmu Pengetahuan)',
+          'TV Program Promotional Posters & Social Feeds',
+          'Campaign Video Editing & Broadcast Motion Assets'
+        ]
+      },
+      id: {
+        cat: 'Identitas Siaran & Grafis Program TV',
+        summary: 'Perancangan logo program, emblem, poster promosi, dan editing video kampanye untuk tayangan televisi nasional di Garuda TV.',
+        role: 'Graphic Designer & Video Editor',
+        sector: 'Broadcast · Televisi Nasional',
+        tags: ['Desain Logo', 'Aset Siaran TV', 'Video Editing'],
+        overview: 'Merancang identitas visual dan logo khusus di nproject untuk sejumlah program edukasi dan kuis di Garuda TV — termasuk "Kotak Inspirasi: Bantu Sekolah", "Jelajah Ilmu Pengetahuan", dan "Adu Cerdas". Menangani alur kerja lengkap mulai dari tipografi logo yang ekspresif dan emblem akademis hingga poster promosi media sosial, materi cetak, serta pengeditan video kampanye.',
+        deliverables: [
+          'Desain Logo Program (Bantu Sekolah, Adu Cerdas)',
+          'Emblem Resmi (Jelajah Ilmu Pengetahuan)',
+          'Poster Promosi Program & Feed Media Sosial',
+          'Video Editing Kampanye & Aset Visual Siaran'
+        ]
+      }
+    },
+    {
+      id: 'smcgroup',
+      num: '04',
+      img: 'smcgroup.jpg',
+      title: 'SMC Group',
+      year: '2021–2022',
+      filters: ['campaign', 'print'],
+      tools: 'Photoshop, Illustrator',
+      en: {
+        cat: 'Travel Marketing & Print Collateral',
+        summary: 'High-clarity travel and Umrah package posters engineered to present dense itinerary, airline, hotel, and pricing information effortlessly.',
+        role: 'Graphic Designer',
+        sector: 'Travel & Umrah',
+        tags: ['Marketing Design', 'Print Ready', 'Information Layout'],
+        overview: 'Designed commercial marketing visuals for SMC Group / Babul Ka\'bah Indonesia covering international Halal tours (Turkey, Aqsa & Wadi Rum) and Umrah packages. The core challenge was information architecture: balancing vibrant destination photo manipulation with scannable price callouts, hotel ratings, departure schedules, airline badges, and legal permit numbers across digital ads and print brochures.',
+        deliverables: [
+          'Umrah & International Tour Promo Posters',
+          'Structured Pricing & Package Iconography Systems',
+          'Instagram Marketing Feeds & Digital Ad Formats',
+          'Print-Ready Flyers & Agency Brochures'
+        ]
+      },
+      id: {
+        cat: 'Desain Pemasaran Travel & Cetak',
+        summary: 'Poster paket perjalanan dan Umrah yang dirancang agar informasi harga, maskapai, hotel, dan jadwal tersampaikan dengan jelas dan menarik.',
+        role: 'Graphic Designer',
+        sector: 'Travel & Umrah',
+        tags: ['Desain Marketing', 'Siap Cetak', 'Tata Letak Info'],
+        overview: 'Mengerjakan materi visual pemasaran untuk SMC Group / Babul Ka\'bah Indonesia yang mencakup paket wisata halal internasional (Turki, Aqsa & Wadi Rum) serta paket Umrah. Tantangan utamanya adalah arsitektur informasi: memadukan manipulasi foto destinasi yang megah dengan harga yang mudah dibaca, detail hotel, jadwal keberangkatan, ikon fasilitas, hingga nomor izin resmi dalam format digital maupun cetak.',
+        deliverables: [
+          'Poster Promo Paket Umrah & Wisata Internasional',
+          'Sistem Ikon Fasilitas & Hierarki Harga Paket',
+          'Konten Feed Instagram & Iklan Digital',
+          'Flyer & Brosur Biro Perjalanan Siap Cetak'
+        ]
+      }
+    }
+  ];
 
-    // Try loading the image
-    lbImg.style.display = 'none';
-    lbPh.style.display = 'flex';
-    const testImg = new Image();
-    testImg.onload = () => {
-      lbImg.src = img;
-      lbImg.alt = card.dataset.title;
-      lbImg.style.display = 'block';
-      lbPh.style.display = 'none';
-    };
-    testImg.onerror = () => {
-      lbPh.textContent = 'Image coming soon — ' + card.dataset.title;
-    };
-    testImg.src = img;
+  /* ── PERSONAL & AI LAB PROJECTS (EXACT 3:2 BOARDS) ── */
+  const LAB_PROJECTS = [
+    {
+      id: 'roblox3d',
+      num: 'A1',
+      img: 'roblox3d.jpg',
+      title: '3D Roblox',
+      year: '2026',
+      tools: 'Blender 5.3 (EEVEE), Python (bpy), ElevenLabs, FFmpeg',
+      video: {
+        src: 'videos/roblox3d.mp4',
+        poster: 'videos/roblox3d-poster.jpg',
+        title: 'At This School, If You Move When The Red Lights Flash, You Vanish!',
+        duration: '0:58',
+        channel: 'inmytoilet',
+        youtubeUrl: 'https://www.youtube.com/shorts/AkwYRpy_bO4'
+      },
+      en: {
+        cat: 'Personal IP · 3D Animated Shorts',
+        summary: '16-episode vertical 9:16 3D animated comedy & thriller series directed in Blender EEVEE with Python automation, mocap, AI-guided UV texturing, and ElevenLabs audio.',
+        role: 'Director, 3D Generalist & Pipeline Creator',
+        sector: 'Vertical 9:16 3D Shorts · 16 Episodes',
+        tags: ['16 Episodes', 'Blender · Python', 'AI UV · ElevenLabs'],
+        overview: 'An original 16-episode vertical 3D animated anthology crafted for YouTube Shorts, Reels, and TikTok—spanning absurd scale comedy (Giant Kitchen Toaster, 10x Bigger Ocean), architectural mysteries (Grand Blox Museum), and midnight plot twists (Backrooms Flicker Lights, 2 AM Empty Porch Doorbell). Built on a custom Python-driven Blender 5.3 EEVEE pipeline combining Poly Haven 4K HDRIs, 2K PBR worlds, mocap crowd acting, AI-painted UV prop textures and 3×3 expression flipbooks, ElevenLabs voice acting, dual-language EN/ID builds, and automated FFmpeg sound/subtitle mastering.',
+        deliverables: [
+          '16 Vertical 9:16 3D Animated Episodes (1080×1920)',
+          'Procedural Blender Python (bpy) Production Pipeline',
+          'Dual-Language EN & ID Localization Builds',
+          'AI UV-Painted Hero Props & Expression Flipbooks',
+          'Multi-Layer Sound Design & Kinetic Subtitle Mastering'
+        ]
+      },
+      id: {
+        cat: 'IP Pribadi · Animasi Pendek 3D',
+        summary: 'Serial animasi 3D vertikal 9:16 sebanyak 16 episode bergenre komedi & thriller di Blender EEVEE dengan otomasi Python, mocap, tekstur UV AI, dan audio ElevenLabs.',
+        role: 'Sutradara, 3D Generalist & Kreator Pipeline',
+        sector: 'Shorts 3D Vertikal 9:16 · 16 Episode',
+        tags: ['16 Episode', 'Blender · Python', 'AI UV · ElevenLabs'],
+        overview: 'Antologi animasi 3D vertikal orisinal sebanyak 16 episode untuk YouTube Shorts, Reels, dan TikTok—mulai dari komedi skala raksasa (Giant Kitchen Toaster, 10x Bigger Ocean), misteri arsitektur (Grand Blox Museum), hingga plot twist tengah malam (Backrooms Flicker Lights, 2 AM Empty Porch Doorbell). Diproduksi lewat pipeline Blender 5.3 EEVEE berbasis Python yang memadukan 4K HDRI Poly Haven, material PBR 2K, animasi mocap karakter, tekstur UV prop & flipbook ekspresi 3×3 berbantuan AI, sulih suara ElevenLabs, versi lokalisasi EN/ID, serta mastering audio dan subtitle otomatis via FFmpeg.',
+        deliverables: [
+          '16 Episode Animasi 3D Vertikal 9:16 (1080×1920)',
+          'Pipeline Produksi Blender Python (bpy) Prosedural',
+          'Versi Lokalisasi Dwi-Bahasa EN & ID',
+          'Prop Hero UV-Painted & Flipbook Ekspresi Berbantuan AI',
+          'Desain Suara Berlapis & Mastering Subtitle Kinetik'
+        ]
+      }
+    },
+    {
+      id: 'wingit-malam',
+      num: 'A2',
+      img: 'wingit-malam.jpg',
+      title: 'Wingit Malam',
+      year: '2026',
+      tools: 'Three.js, Canvas 2D, ElevenLabs AI, Playwright, FFmpeg, Python (PIL)',
+      video: {
+        src: 'videos/wingit-malam.mp4',
+        poster: 'videos/wingit-malam-poster.jpg',
+        title: 'Begu Ganjang — Jangan Pernah Mendongak Saat Maghrib!',
+        duration: '1:57',
+        channel: 'Wingit Malam',
+        youtubeUrl: 'https://www.youtube.com/shorts/Uzh8TMe-MTc'
+      },
+      en: {
+        cat: 'Personal IP · Horror Animation Shorts & Web',
+        summary: '19-episode Indonesian regional folklore horror anthology, procedural movie-poster key art system, and interactive Three.js dark-corridor web hub.',
+        role: 'Creator, Art Director & Pipeline Developer',
+        sector: 'Folklore Horror Shorts & 3D Web · 19 Episodes',
+        tags: ['19 Episodes', 'Three.js · Canvas 2D', 'ElevenLabs · PIL'],
+        overview: 'Wingit Malam adapts regional Indonesian urban legends and taboos—from Kuyang in Kalimantan, Begu Ganjang in Tapanuli, and Antu Banyu on the Musi River to Palasik Kuduang in Nagari Pariangan and Parakang in South Sulawesi—into atmospheric 9:16 animated horror shorts (@wingitmalam). Built as a self-directed studio pipeline combining custom HTML5 Canvas 2D articulated rigs, hybrid Matte 3D Three.js sets, Node/Playwright + FFmpeg rendering, ElevenLabs multi-character AI narration & SFX, Python/PIL procedural poster covers (50+ variants), and an interactive Three.js swinging-bulb corridor web portal.',
+        deliverables: [
+          '19 Vertical 9:16 Horror Episodes (1080×1920)',
+          'Procedural Key Art & Poster Cover System (50+ Variants)',
+          'Custom 2D / 2.5D / Hybrid-3D Animation Engine',
+          'Multi-Character AI VO, BGM & Waveform-Synced Mixes',
+          'Interactive 3D Three.js Dark-Corridor Web Portal'
+        ]
+      },
+      id: {
+        cat: 'IP Pribadi · Animasi Horor Shorts & Web',
+        summary: 'Antologi animasi horor folklor Nusantara 19 episode, sistem poster key-art prosedural, serta portal web lorong gelap 3D berbasis Three.js.',
+        role: 'Kreator, Pengarah Seni & Pengembang Pipeline',
+        sector: 'Shorts Horor Folklor & Web 3D · 19 Episode',
+        tags: ['19 Episode', 'Three.js · Canvas 2D', 'ElevenLabs · PIL'],
+        overview: 'Wingit Malam mengadaptasi mitos hantu dan pantangan daerah Nusantara—mulai dari Kuyang di Kalimantan, Begu Ganjang di Tapanuli, dan Antu Banyu di Sungai Musi hingga Palasik Kuduang di Nagari Pariangan dan Parakang di Sulawesi Selatan—menjadi film animasi horor vertikal 9:16 (@wingitmalam). Diproduksi melalui pipeline studio mandiri yang memadukan rig karakter 2D HTML5 Canvas, latar 3D Three.js hibrida, render Node/Playwright + FFmpeg, sulih suara multi-karakter & SFX AI ElevenLabs, generator poster key-art Python/PIL (50+ varian), serta portal web 3D Three.js interaktif.',
+        deliverables: [
+          '19 Episode Animasi Horor Vertikal 9:16 (1080×1920)',
+          'Sistem Poster Cover & Key Art Prosedural (50+ Varian)',
+          'Mesin Animasi 2D / 2.5D / 3D Hibrida Mandiri',
+          'VO Multi-Karakter AI, BGM & Mixing Sinkron Waveform',
+          'Portal Web Lorong Gelap 3D Three.js Interaktif'
+        ]
+      }
+    },
+    {
+      id: 'sains-8bit',
+      num: 'A3',
+      img: 'sains-8bit.jpg',
+      title: 'Sains 8-Bit',
+      year: '2026',
+      tools: 'Remotion 4, React / TypeScript, Python (PIL), AI Pixel Art, Web Audio API',
+      video: {
+        src: 'videos/sains-8bit.mp4',
+        poster: 'videos/sains-8bit-poster.jpg',
+        title: 'Kok Bisa Ya Digigit Nyamuk Langsung Bentol Merah & Gatal?',
+        duration: '0:30',
+        channel: 'Sains 8-Bit',
+        youtubeUrl: 'https://www.youtube.com/shorts/urcryvv8F_4'
+      },
+      en: {
+        cat: 'Personal IP · Edutainment Shorts & Web',
+        summary: '6-episode vertical 8-bit science explainer series, retro pixel-art brand kit, and interactive Pixel Microscope HTML5 web lab built with Remotion and Python.',
+        role: 'Creator, Art Director & Creative Technologist',
+        sector: '8-Bit Edutainment Shorts & Web · 06 Episodes',
+        tags: ['06 Episodes', 'Remotion · TypeScript', 'AI Pixel · Web Lab'],
+        overview: 'Sains 8-Bit turns everyday "how does that happen?" human-body science questions—from why kerokan reddens skin, scabs itch, and red onions trigger tears to why mosquito bites swell and yawns spread—into punchy 30-second retro JRPG animations (@sains8bit_id). Each episode opens on relatable Indonesian scenes before zooming 100× into cells and nerves via a custom Remotion/TypeScript pixel-buffer engine, AI-assisted sprites cleaned in Python/PIL, and procedural chiptune audio, extended into an interactive HTML5 Canvas Pixel Microscope Lab portal.',
+        deliverables: [
+          '6 Vertical 9:16 Animated Episodes (1080×1920)',
+          'Pixel-Art Brand Kit & Mascot Emblems',
+          'Custom Remotion Pixel-Buffer Engine',
+          'Procedural Chiptune BGM & SFX Pack',
+          'Interactive Pixel Microscope HTML5 Web Portal'
+        ]
+      },
+      id: {
+        cat: 'IP Pribadi · Edutainment Shorts & Web',
+        summary: 'Serial edukasi sains 8-bit vertikal 6 episode, identitas visual pixel-art, serta portal web mikroskop interaktif berbasis Remotion, Python, dan aset pixel AI.',
+        role: 'Kreator, Pengarah Seni & Creative Technologist',
+        sector: 'Shorts Edukasi 8-Bit & Web · 06 Episode',
+        tags: ['06 Episode', 'Remotion · TypeScript', 'AI Pixel · Web Lab'],
+        overview: 'Sains 8-Bit menjawab pertanyaan sehari-hari "Kok bisa ya?" seputar sains tubuh manusia—mulai dari kerokan bikin merah, koreng gatal, mata perih saat mengiris bawang, hingga bentol gigitan nyamuk dan menguap menular—lewat animasi 30 detik bergaya JRPG retro (@sains8bit_id). Setiap episode membuka adegan keseharian Indonesia sebelum zoom mikro 100× ke dalam sel dan saraf melalui mesin animasi pixel-buffer Remotion/TypeScript buatan sendiri, sprite berbantuan AI yang dipoles via Python/PIL, audio chiptune prosedural, serta portal web interaktif Pixel Microscope Lab.',
+        deliverables: [
+          '6 Episode Animasi Vertikal 9:16 (1080×1920)',
+          'Brand Kit & Maskot Pixel-Art',
+          'Mesin Animasi Pixel-Buffer Remotion Mandiri',
+          'Paket BGM & SFX Chiptune Prosedural',
+          'Portal Web Interaktif Pixel Microscope Lab'
+        ]
+      }
+    }
+  ];
 
-    lb.classList.add('active');
+  /* ── CLIENT ARCHIVE DATA (FROM PORTFOLIO 2026 & CV) ── */
+  const ARCHIVE = [
+    {
+      year: '2025–2026',
+      client: 'Warjonusantara — Photobooth',
+      badge: { en: 'Collateral', id: 'Kolateral' },
+      en: {
+        discipline: 'Print Frame & Experience Design',
+        sector: 'F&B Chain',
+        detail: 'Designed a multi-theme set of custom 2×3 photo-strip frames for Warjonusantara in-store photobooths — ranging from playful doodle patterns and retro checkered grids to clean ticket-stub and vintage scalloped borders, keeping the #PastiBikinNagih brand signature front and center on every guest takeaway.',
+        deliverables: ['4+ Custom Frame Themes', 'Print Die-Cut Alignment', 'Branded Guest Keepsakes']
+      },
+      id: {
+        discipline: 'Desain Frame Cetak & Pengalaman',
+        sector: 'Jaringan F&B',
+        detail: 'Merancang rangkaian frame strip photobooth 2×3 multi-tema untuk outlet Warjonusantara — mulai dari pola doodle ceria, grid retro, tiket minimalis, hingga bingkai vintage — menjaga identitas #PastiBikinNagih tetap menonjol di setiap hasil foto pengunjung.',
+        deliverables: ['4+ Tema Frame Khusus', 'Presisi Layout Siap Cetak', 'Souvenir Foto Bermerek']
+      }
+    },
+    {
+      year: '2024',
+      client: 'Strong New York',
+      badge: { en: 'International', id: 'Internasional' },
+      en: {
+        discipline: 'Streetwear & Apparel Graphics',
+        sector: 'Fitness · USA',
+        detail: 'Freelance apparel graphic design for New York-based strength & conditioning brand Strong New York. Developed bold athletic streetwear artwork across utility button-down work shirts and sleeveless training tees — combining gothic blackletter typography, electric monochrome illustrations, and sharp typographic lockups ("Live Fast Die Strong").',
+        deliverables: ['Work Shirt Back & Chest Graphics', 'Sleeveless Tee Graphic Illustration', 'Print-Ready Screen Separation']
+      },
+      id: {
+        discipline: 'Grafis Streetwear & Apparel',
+        sector: 'Fitness · Amerika Serikat',
+        detail: 'Proyek freelance desain apparel untuk brand kebugaran asal New York, Strong New York. Mengembangkan grafis streetwear pada kemeja kerja lengan pendek dan kaus tanpa lengan — memadukan tipografi blackletter gotik, ilustrasi monokrom elektrik, dan tipografi berani ("Live Fast Die Strong").',
+        deliverables: ['Grafis Kemeja Depan & Belakang', 'Ilustrasi Kaus Training', 'File Pisah Warna Siap Sablon']
+      }
+    },
+    {
+      year: '2023–2024',
+      client: 'Web3 Visual Commissions',
+      badge: { en: 'Global', id: 'Global' },
+      en: {
+        discipline: 'Digital Illustration & Social Headers',
+        sector: 'Web3 & Communities',
+        detail: 'Delivered custom Twitter/X headers, character compositions, and 3D/illustrated banners for international Web3 communities and collectors — including Ludociel, BugaUniverse, Wick Capital, 0xPEN, and The Outlaws.',
+        deliverables: ['Custom Social Banners', 'Character Collage Art', 'Brand & Community Visuals']
+      },
+      id: {
+        discipline: 'Ilustrasi Digital & Banner Sosial',
+        sector: 'Web3 & Komunitas',
+        detail: 'Mengerjakan komisi banner Twitter/X, komposisi karakter, serta ilustrasi visual untuk komunitas dan kolektor Web3 internasional — termasuk Ludociel, BugaUniverse, Wick Capital, 0xPEN, dan The Outlaws.',
+        deliverables: ['Banner Sosial Kustom', 'Seni Kolase Karakter', 'Visual Komunitas & Brand']
+      }
+    },
+    {
+      year: '2022',
+      client: 'Kamengski — "Cuci Gudang"',
+      badge: { en: 'Featured Collab', id: 'Kolaborasi Pilihan' },
+      en: {
+        discipline: 'Apparel Graphic Collaboration',
+        sector: 'Streetwear · Indonesia',
+        detail: 'Invited by iconic Indonesian parody streetwear label Kamengski to collaborate on the "Cuci Gudang" graphic capsule — a razor-sharp cultural parody remixing luxury heritage motifs into Indonesian street humor. The piece gained viral recognition and was spotted worn by public figures including Jaden Smith and local Indonesian creatives.',
+        deliverables: ['Capsule Graphic Artwork', 'Parody Emblem Typography', 'Apparel Print Preparation']
+      },
+      id: {
+        discipline: 'Kolaborasi Grafis Apparel',
+        sector: 'Streetwear · Indonesia',
+        detail: 'Dipercaya berkolaborasi bersama label streetwear parodi ternama Indonesia, Kamengski, untuk artikel "Cuci Gudang" — sebuah parodi visual cerdas yang memadukan estetika rumah mode mewah dengan humor lokal. Artikel ini meraih sorotan luas hingga dikenakan oleh figur publik seperti Jaden Smith dan kreator lokal.',
+        deliverables: ['Artwork Grafis Kapsul', 'Tipografi Emblem Parodi', 'Persiapan Cetak Apparel']
+      }
+    },
+    {
+      year: '2021',
+      client: 'Megapunk',
+      badge: null,
+      en: {
+        discipline: 'Homage Tee Graphic Series',
+        sector: 'Streetwear · Indonesia',
+        detail: 'Designed vintage 90s rap-tee inspired homage graphics for local streetwear label Megapunk, featuring layered halftone photo collages, metallic bevel lettering, and distressed concert aesthetics (Playboi Carti, A$AP Rocky tribute tees).',
+        deliverables: ['90s Bootleg / Homage Graphics', 'Photo Manipulation & Type Effects', 'Oversized Tee Print Layout']
+      },
+      id: {
+        discipline: 'Seri Grafis Homage Tee',
+        sector: 'Streetwear · Indonesia',
+        detail: 'Merancang seri grafis bergaya rap-tee era 90-an untuk label lokal Megapunk, memadukan kolase foto halftone berlapis, tipografi efek krom, dan nuansa konser klasik (seri tribute Playboi Carti & A$AP Rocky).',
+        deliverables: ['Grafis Gaya Bootleg / Homage 90-an', 'Manipulasi Foto & Efek Teks', 'Tata Letak Cetak Kaus Oversize']
+      }
+    },
+    {
+      year: '2019–2021',
+      client: 'Sekilas Kembali',
+      badge: null,
+      en: {
+        discipline: 'In-House Apparel & Print Production',
+        sector: 'Streetwear · Depok',
+        detail: 'Full-cycle graphic design and print production responsibility for local streetwear label Sekilas Kembali across tees, woven shirts, pants, and accessories — including custom Zippo/lighter wraps, bootleg pop-culture prints ("Terapi Scott"), and lookbook social visuals.',
+        deliverables: ['Full Garment Graphics (Tees, Shirts, Pants)', 'Custom Lighter & Accessory Prints', 'Lookbook & Social Visuals']
+      },
+      id: {
+        discipline: 'Desain Apparel & Produksi Cetak',
+        sector: 'Streetwear · Depok',
+        detail: 'Bertanggung jawab penuh atas desain grafis hingga produksi cetak untuk brand streetwear Sekilas Kembali di berbagai media seperti kaus, kemeja, celana, dan aksesori — termasuk desain korek api kustom, grafis pop-culture ("Terapi Scott"), serta konten visual media sosial.',
+        deliverables: ['Grafis Apparel Lengkap (Baju, Kemeja, Celana)', 'Desain Aksesori & Korek Kustom', 'Visual Lookbook & Media Sosial']
+      }
+    }
+  ];
+
+  /* ── EXPERIENCE TIMELINE DATA ── */
+  const EXPERIENCE = [
+    {
+      num: '01',
+      period: { en: '2025 — Present', id: '2025 — Sekarang' },
+      company: 'Warjonusantara',
+      role: { en: 'Freelance Graphic Designer', id: 'Freelance Graphic Designer' },
+      badge: { en: 'F&B · Freelance', id: 'F&B · Freelance' },
+      desc: {
+        en: 'End-to-end visual design for Warjonusantara social media channels, promotional campaigns, event posters, and custom multi-theme photobooth frames across outlets.',
+        id: 'Bertanggung jawab penuh atas seluruh desain media sosial Warjonusantara, kampanye promo, poster acara outlet, hingga desain frame photobooth multi-tema di berbagai cabang.'
+      }
+    },
+    {
+      num: '02',
+      period: { en: 'Mar 2024 — Oct 2025', id: 'Mar 2024 — Okt 2025' },
+      company: 'Anora Jakarta',
+      role: { en: 'Graphic Designer', id: 'Graphic Designer' },
+      badge: { en: 'F&B · Branding', id: 'F&B · Branding' },
+      desc: {
+        en: 'Designed daily live-music event posters and promotional campaigns for Instagram, developed café brand collateral (cups, menus, employee uniforms, ID cards), and oversaw print-ready production quality with the marketing team.',
+        id: 'Mendesain poster harian acara musik/band dan promosi produk untuk Instagram, mengembangkan identitas merek kafe (cup, menu, seragam, ID card), serta menjaga kualitas desain hingga file siap cetak bersama tim marketing.'
+      }
+    },
+    {
+      num: '03',
+      period: { en: 'Jan 2023 — Mar 2024', id: 'Jan 2023 — Mar 2024' },
+      company: 'nproject (Garuda TV)',
+      role: { en: 'Graphic Designer & Video Editor', id: 'Graphic Designer & Video Editor' },
+      badge: { en: 'Broadcast · TV', id: 'Broadcast · TV' },
+      desc: {
+        en: 'Created program logos, broadcast graphic assets, and social media visuals for Garuda TV shows ("Bantu Sekolah", "Adu Cerdas", "Jelajah Ilmu Pengetahuan"), alongside campaign video editing from concept to final output.',
+        id: 'Membuat logo, aset visual siaran, dan konten media sosial untuk program Garuda TV ("Bantu Sekolah", "Adu Cerdas", "Jelajah Ilmu Pengetahuan"), sekaligus mengedit video kampanye dari tahap konsep hingga produksi akhir.'
+      }
+    },
+    {
+      num: '04',
+      period: { en: 'Aug 2021 — Oct 2022', id: 'Agu 2021 — Okt 2022' },
+      company: 'SMC Group',
+      role: { en: 'Graphic Designer', id: 'Graphic Designer' },
+      badge: { en: 'Travel · Marketing', id: 'Travel · Pemasaran' },
+      desc: {
+        en: 'Produced digital and print marketing designs for international tour and Umrah packages — including promotional posters, Instagram feeds, and agency brochures.',
+        id: 'Membuat materi desain pemasaran digital maupun cetak untuk paket wisata internasional dan Umrah — meliputi poster promo, feed Instagram, serta brosur biro perjalanan.'
+      }
+    },
+    {
+      num: '05',
+      period: { en: 'May 2019 — Mar 2021', id: 'Mei 2019 — Mar 2021' },
+      company: 'Sekilas Kembali',
+      role: { en: 'Graphic Designer', id: 'Graphic Designer' },
+      badge: { en: 'Apparel · Streetwear', id: 'Apparel · Streetwear' },
+      desc: {
+        en: 'Led garment graphic design and print preparation across tees, shirts, pants, and accessories for a Depok-based streetwear label, plus social media visual direction.',
+        id: 'Menangani desain grafis dan persiapan percetakan untuk berbagai media apparel (kaus, kemeja, celana, dan aksesori) serta konten visual media sosial untuk label streetwear asal Depok.'
+      }
+    }
+  ];
+
+  /* ── CAPABILITIES / SERVICES DATA (2x2 SWISS GRID) ── */
+  const CAPABILITIES = [
+    {
+      num: '01',
+      icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>',
+      en: {
+        title: 'Brand Identity & Collateral',
+        desc: 'Cohesive visual identities built to scale cleanly from social avatars to physical packaging, menus, uniforms, and broadcast bumpers.',
+        items: ['Logo & Emblem Design', 'Color & Type Systems', 'Packaging, Cups & Menus', 'Uniforms & Brand Guidelines']
+      },
+      id: {
+        title: 'Identitas Brand & Kolateral',
+        desc: 'Sistem identitas visual yang utuh dan siap diterapkan dari profil digital hingga kemasan fisik, menu, seragam, dan aset siaran.',
+        items: ['Desain Logo & Emblem', 'Sistem Warna & Tipografi', 'Kemasan, Cup & Menu', 'Seragam & Panduan Brand']
+      }
+    },
+    {
+      num: '02',
+      icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>',
+      en: {
+        title: 'Social Media & Campaign Visuals',
+        desc: 'High-impact feeds, stories, and promotional graphics designed with clear visual hierarchy to keep audiences engaged and drive action.',
+        items: ['Daily Feed & Story Systems', 'Seasonal Promo Campaigns', 'Live Event & Gig Posters', 'Digital Ad Creatives']
+      },
+      id: {
+        title: 'Media Sosial & Kampanye Visual',
+        desc: 'Visual feed, story, dan kampanye promosi dengan hierarki informasi yang kuat untuk menarik perhatian audiens dan mendorong konversi.',
+        items: ['Sistem Feed & Story Harian', 'Kampanye Promo Musiman', 'Poster Event & Konser', 'Materi Iklan Digital']
+      }
+    },
+    {
+      num: '03',
+      icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/></svg>',
+      en: {
+        title: 'Apparel, Merch & Print Craft',
+        desc: 'Streetwear graphics, homage tees, custom merchandise, and print-ready marketing assets prepared with strict press standards.',
+        items: ['Streetwear & Graphic Tees', 'Merch & Custom Accessories', 'Event Posters & Brochures', 'Pre-Press Print-Ready Files']
+      },
+      id: {
+        title: 'Apparel, Merch & Karya Cetak',
+        desc: 'Grafis streetwear, homage tee, merchandise kustom, serta materi cetak pemasaran yang disiapkan sesuai standar produksi percetakan.',
+        items: ['Kaus Grafis & Streetwear', 'Merch & Aksesori Kustom', 'Poster Event & Brosur', 'File Pra-Cetak Siap Produksi']
+      }
+    },
+    {
+      num: '04',
+      icon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2" ry="2"/></svg>',
+      en: {
+        title: 'Motion, Video & Visual Capture',
+        desc: 'Dynamic short-form edits, broadcast motion assets, photography, and aerial drone visuals to round out modern brand storytelling.',
+        items: ['Campaign & Reels Editing', 'Broadcast Graphic Assets', 'Product & Event Shoot', 'Aerial Drone Footage']
+      },
+      id: {
+        title: 'Motion, Video & Produksi Visual',
+        desc: 'Editing video singkat yang dinamis, aset grafis siaran, fotografi, dan pengambilan gambar drone untuk melengkapi cerita brand modern.',
+        items: ['Editing Video & Reels', 'Aset Grafis Siaran TV', 'Fotografi & Videografi', 'Pengambilan Gambar Drone']
+      }
+    }
+  ];
+
+  /* ── STATE ── */
+  let currentLang = (document.documentElement.getAttribute('lang') === 'id') ? 'id' : 'en';
+  let currentFilter = 'all';
+  let activeModalCollection = 'works';
+  let activeModalIndex = 0;
+  let activeModalTab = 'board';
+  let loadedVideoSrc = '';
+  let openArchiveIdx = 0;
+
+  /* ── ELEMENTS ── */
+  const worksGrid = document.getElementById('worksGrid');
+  const labGrid = document.getElementById('labGrid');
+  const archiveRows = document.getElementById('archiveRows');
+  const expList = document.getElementById('expList');
+  const capGrid = document.getElementById('capGrid');
+
+  const modal = document.getElementById('caseModal');
+  const modalMediaBar = document.getElementById('modalMediaBar');
+  const modalTabBoard = document.getElementById('modalTabBoard');
+  const modalTabVideo = document.getElementById('modalTabVideo');
+  const modalStage = document.getElementById('modalStage');
+  const modalImg = document.getElementById('modalImg');
+  const modalVideoStage = document.getElementById('modalVideoStage');
+  const modalVideo = document.getElementById('modalVideo');
+  const modalVideoSource = document.getElementById('modalVideoSource');
+  const modalVideoTitle = document.getElementById('modalVideoTitle');
+  const modalVideoDur = document.getElementById('modalVideoDur');
+  const modalVideoChannel = document.getElementById('modalVideoChannel');
+  const modalYtLink = document.getElementById('modalYtLink');
+  const modalZoomBtn = document.getElementById('modalZoomBtn');
+  const modalSectorLabel = document.getElementById('modalSectorLabel');
+  const modalToolsLabel = document.getElementById('modalToolsLabel');
+
+  /* ── RENDER WORKS ── */
+  function renderWorks() {
+    worksGrid.innerHTML = WORKS.map((w, idx) => {
+      const copy = w[currentLang];
+      const hidden = currentFilter !== 'all' && !w.filters.includes(currentFilter);
+      const tagsHtml = copy.tags.map(t => `<span class="work-tag">${t}</span>`).join('');
+      return `
+        <button type="button" class="work-card ${hidden ? 'is-hidden' : ''}" data-work-index="${idx}" aria-label="${w.title} — ${copy.cat}">
+          <div class="work-frame">
+            <div class="work-media">
+              <img src="${w.img}" alt="${w.title} — ${copy.cat}" loading="${idx < 2 ? 'eager' : 'lazy'}" width="1200" height="800"/>
+              <div class="work-overlay">
+                <span class="work-pill-cta">${I18N[currentLang]['works.viewCase']}</span>
+              </div>
+            </div>
+          </div>
+          <div class="work-caption">
+            <div class="work-top-row">
+              <div class="work-title-group">
+                <span class="work-num">${w.num}</span>
+                <span class="work-title">${w.title}</span>
+              </div>
+              <span class="work-year">${w.year}</span>
+            </div>
+            <p class="work-desc">${copy.summary}</p>
+            <div class="work-tags">${tagsHtml}</div>
+          </div>
+        </button>
+      `;
+    }).join('');
+
+    worksGrid.querySelectorAll('.work-card').forEach(btn => {
+      btn.addEventListener('click', () => {
+        openModal('works', Number(btn.dataset.workIndex));
+      });
+    });
+  }
+
+  /* ── RENDER PERSONAL & AI LAB ── */
+  function renderLab() {
+    const dict = I18N[currentLang];
+    labGrid.innerHTML = LAB_PROJECTS.map((p, idx) => {
+      const copy = p[currentLang];
+      const tagsHtml = copy.tags.map((t, tIdx) => `<span class="work-tag${tIdx === 0 ? ' is-metric' : ''}">${t}</span>`).join('');
+      const hasVideo = Boolean(p.video);
+      const reelBadgeHtml = hasVideo
+        ? `<span class="work-pill-reel" aria-hidden="true"><span class="play-tri">▶</span>${p.video.duration}</span>`
+        : '';
+      const actionsHtml = hasVideo ? `
+        <div class="lab-card-actions">
+          <button type="button" class="lab-watch-btn" data-action="video" aria-label="${p.title} — ${dict['lab.watchVideo']} (${p.video.duration})">
+            <span class="play-tri" aria-hidden="true">▶</span>
+            <span>${dict['lab.watchVideo']}</span>
+            <span class="lab-watch-dur">${p.video.duration}</span>
+          </button>
+          <button type="button" class="lab-board-link" data-action="board">
+            ${dict['works.viewCase']}
+          </button>
+        </div>
+      ` : '';
+      return `
+        <article class="work-card work-card-lab" data-lab-index="${idx}">
+          <button type="button" class="work-frame-trigger" data-action="board" aria-label="${p.title} — ${copy.cat}">
+            <span class="work-frame">
+              <span class="work-media">
+                <img src="${p.img}" alt="${p.title} — ${copy.cat}" loading="lazy" width="1200" height="800"/>
+                <span class="work-overlay">
+                  <span class="work-pill-cta">${dict['works.viewCase']}</span>
+                  ${reelBadgeHtml}
+                </span>
+              </span>
+            </span>
+          </button>
+          <div class="work-caption">
+            <div class="work-top-row">
+              <div class="work-title-group">
+                <span class="work-num">${p.num}</span>
+                <button type="button" class="work-title-btn" data-action="board">${p.title}</button>
+              </div>
+              <span class="work-year">${p.year}</span>
+            </div>
+            <p class="work-desc">${copy.summary}</p>
+            <div class="work-tags">${tagsHtml}</div>
+            ${actionsHtml}
+          </div>
+        </article>
+      `;
+    }).join('');
+
+    labGrid.querySelectorAll('.work-card-lab').forEach(card => {
+      const idx = Number(card.dataset.labIndex);
+      card.addEventListener('click', e => {
+        if (e.target.closest('button, a')) return;
+        openModal('lab', idx, 'board');
+      });
+      card.querySelectorAll('[data-action="video"]').forEach(btn => {
+        btn.addEventListener('click', e => {
+          e.stopPropagation();
+          openModal('lab', idx, 'video');
+        });
+      });
+      card.querySelectorAll('[data-action="board"]').forEach(btn => {
+        btn.addEventListener('click', e => {
+          e.stopPropagation();
+          openModal('lab', idx, 'board');
+        });
+      });
+    });
+  }
+
+  /* ── RENDER ARCHIVE ── */
+  function renderArchive() {
+    archiveRows.innerHTML = ARCHIVE.map((item, idx) => {
+      const copy = item[currentLang];
+      const isOpen = idx === openArchiveIdx;
+      const badgeHtml = item.badge ? `<span class="ar-badge">${item.badge[currentLang]}</span>` : '';
+      const delivHtml = copy.deliverables.map(d => `<span>${d}</span>`).join('');
+      return `
+        <div class="archive-item ${isOpen ? 'open' : ''}" data-archive-idx="${idx}">
+          <button type="button" class="archive-trigger" aria-expanded="${isOpen}">
+            <span class="ar-year">${item.year}</span>
+            <span class="ar-client">${item.client} ${badgeHtml}</span>
+            <span class="ar-role">${copy.discipline}</span>
+            <span class="ar-sector">${copy.sector}</span>
+            <span class="ar-plus" aria-hidden="true">+</span>
+          </button>
+          <div class="archive-panel">
+            <div class="archive-panel-inner">
+              <div class="archive-detail">
+                <p>${copy.detail}</p>
+                <div class="archive-deliverables">${delivHtml}</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }).join('');
+
+    archiveRows.querySelectorAll('.archive-trigger').forEach(trigger => {
+      trigger.addEventListener('click', () => {
+        const parent = trigger.closest('.archive-item');
+        const idx = Number(parent.dataset.archiveIdx);
+        openArchiveIdx = (openArchiveIdx === idx) ? -1 : idx;
+        archiveRows.querySelectorAll('.archive-item').forEach(row => {
+          const rIdx = Number(row.dataset.archiveIdx);
+          const open = rIdx === openArchiveIdx;
+          row.classList.toggle('open', open);
+          row.querySelector('.archive-trigger').setAttribute('aria-expanded', String(open));
+        });
+      });
+    });
+  }
+
+  /* ── RENDER EXPERIENCE ── */
+  function renderExperience() {
+    expList.innerHTML = EXPERIENCE.map(e => `
+      <article class="exp-row">
+        <div class="exp-idx">${e.num}</div>
+        <div class="exp-period">${e.period[currentLang]}</div>
+        <div>
+          <h3 class="exp-company">${e.company}</h3>
+          <div class="exp-role">${e.role[currentLang]}</div>
+          <p class="exp-desc">${e.desc[currentLang]}</p>
+        </div>
+        <div class="exp-tag">${e.badge[currentLang]}</div>
+      </article>
+    `).join('');
+  }
+
+  /* ── RENDER CAPABILITIES ── */
+  function renderCapabilities() {
+    capGrid.innerHTML = CAPABILITIES.map(c => {
+      const copy = c[currentLang];
+      const listHtml = copy.items.map(i => `<li>${i}</li>`).join('');
+      return `
+        <article class="cap-card">
+          <div>
+            <div class="cap-top">
+              <span class="cap-num">${c.num}</span>
+              <span class="cap-icon" aria-hidden="true">${c.icon}</span>
+            </div>
+            <h3 class="cap-title">${copy.title}</h3>
+            <p class="cap-desc">${copy.desc}</p>
+          </div>
+          <ul class="cap-list">${listHtml}</ul>
+        </article>
+      `;
+    }).join('');
+  }
+
+  /* ── APPLY LANGUAGE ── */
+  function applyLanguage(lang) {
+    currentLang = (lang === 'id') ? 'id' : 'en';
+    document.documentElement.setAttribute('lang', currentLang);
+    try { localStorage.setItem('ym_lang', currentLang); } catch (e) {}
+
+    const dict = I18N[currentLang];
+    document.title = dict['page.title'];
+
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const key = el.getAttribute('data-i18n');
+      if (dict[key] !== undefined) el.textContent = dict[key];
+    });
+
+    document.querySelectorAll('[data-i18n-html]').forEach(el => {
+      const key = el.getAttribute('data-i18n-html');
+      if (dict[key] !== undefined) el.innerHTML = dict[key];
+    });
+
+    document.querySelectorAll('[data-lang-switch]').forEach(btn => {
+      const isMatch = btn.getAttribute('data-lang-switch') === currentLang;
+      btn.classList.toggle('active', isMatch);
+      btn.setAttribute('aria-pressed', String(isMatch));
+    });
+
+    renderWorks();
+    renderLab();
+    renderArchive();
+    renderExperience();
+    renderCapabilities();
+
+    if (modal.classList.contains('open')) {
+      populateModal(activeModalCollection, activeModalIndex, activeModalTab, { preservePlayback: true });
+    }
+  }
+
+  /* ── CASE STUDY MODAL ── */
+  function getModalList(collection) {
+    return collection === 'lab' ? LAB_PROJECTS : WORKS;
+  }
+
+  function stopModalVideo() {
+    try {
+      modalVideo.pause();
+      if (modalVideo.readyState > 0 || modalVideo.currentTime > 0) {
+        modalVideo.currentTime = 0;
+      }
+    } catch (e) {}
+  }
+
+  function setModalMediaTab(tab, item) {
+    const currentItem = item || getModalList(activeModalCollection)[activeModalIndex];
+    const hasVideo = Boolean(currentItem && currentItem.video);
+    const nextTab = (tab === 'video' && hasVideo) ? 'video' : 'board';
+    activeModalTab = nextTab;
+
+    const isVideo = nextTab === 'video';
+    modalTabBoard.classList.toggle('active', !isVideo);
+    modalTabBoard.setAttribute('aria-selected', String(!isVideo));
+    modalTabVideo.classList.toggle('active', isVideo);
+    modalTabVideo.setAttribute('aria-selected', String(isVideo));
+
+    if (isVideo) {
+      modalStage.classList.remove('zoomed');
+      modalZoomBtn.textContent = I18N[currentLang]['modal.zoomIn'];
+      modalZoomBtn.hidden = true;
+      modalStage.hidden = true;
+      modalVideoStage.hidden = false;
+
+      if (loadedVideoSrc !== currentItem.video.src) {
+        modalVideo.poster = currentItem.video.poster;
+        modalVideoSource.src = currentItem.video.src;
+        modalVideo.preload = 'metadata';
+        modalVideo.load();
+        loadedVideoSrc = currentItem.video.src;
+      }
+    } else {
+      stopModalVideo();
+      modalVideoStage.hidden = true;
+      modalStage.hidden = false;
+      modalZoomBtn.hidden = false;
+    }
+  }
+
+  function populateModal(collection, idx, initialTab, opts) {
+    const preservePlayback = Boolean(opts && opts.preservePlayback);
+    activeModalCollection = collection === 'lab' ? 'lab' : 'works';
+    const list = getModalList(activeModalCollection);
+    activeModalIndex = (idx + list.length) % list.length;
+    const item = list[activeModalIndex];
+    const copy = item[currentLang];
+    const prevIdx = (activeModalIndex - 1 + list.length) % list.length;
+    const nextIdx = (activeModalIndex + 1) % list.length;
+    const isLab = activeModalCollection === 'lab';
+    const hasVideo = Boolean(item.video);
+    const dict = I18N[currentLang];
+    const displayNum = String(activeModalIndex + 1).padStart(2, '0');
+    const displayTotal = String(list.length).padStart(2, '0');
+
+    if (!preservePlayback) {
+      stopModalVideo();
+      modalStage.classList.remove('zoomed');
+    }
+    const isZoomed = modalStage.classList.contains('zoomed');
+    modalZoomBtn.textContent = isZoomed ? dict['modal.zoomOut'] : dict['modal.zoomIn'];
+
+    modalSectorLabel.textContent = isLab ? dict['modal.format'] : dict['modal.sector'];
+    modalToolsLabel.textContent = isLab ? dict['modal.stack'] : dict['modal.tools'];
+
+    document.getElementById('modalCounter').textContent = `${displayNum} / ${displayTotal}`;
+    document.getElementById('modalCrumbTitle').textContent = item.title;
+    modalImg.src = item.img;
+    modalImg.alt = `${item.title} — ${copy.cat}`;
+    document.getElementById('modalCat').textContent = copy.cat;
+    document.getElementById('modalTitle').textContent = item.title;
+    document.getElementById('modalRole').textContent = copy.role;
+    document.getElementById('modalYear').textContent = item.year;
+    document.getElementById('modalSector').textContent = copy.sector;
+    document.getElementById('modalTools').textContent = item.tools;
+    document.getElementById('modalOverview').textContent = copy.overview;
+    document.getElementById('modalDeliv').innerHTML = copy.deliverables.map(d => `<li>${d}</li>`).join('');
+    document.getElementById('modalPrevName').textContent = list[prevIdx].title;
+    document.getElementById('modalNextName').textContent = list[nextIdx].title;
+
+    modalMediaBar.hidden = !hasVideo;
+    if (hasVideo) {
+      modalVideoTitle.textContent = item.video.title;
+      modalVideoDur.textContent = item.video.duration;
+      modalVideoChannel.textContent = item.video.channel;
+      modalYtLink.href = item.video.youtubeUrl;
+      modalVideo.poster = item.video.poster;
+      if (!preservePlayback && loadedVideoSrc && loadedVideoSrc !== item.video.src) {
+        modalVideoSource.removeAttribute('src');
+        modalVideo.preload = 'none';
+        modalVideo.load();
+        loadedVideoSrc = '';
+      }
+      setModalMediaTab(initialTab === 'video' ? 'video' : 'board', item);
+    } else {
+      if (loadedVideoSrc) {
+        modalVideoSource.removeAttribute('src');
+        modalVideo.removeAttribute('poster');
+        modalVideo.preload = 'none';
+        modalVideo.load();
+        loadedVideoSrc = '';
+      }
+      setModalMediaTab('board', item);
+    }
+
+    if (!preservePlayback) {
+      document.getElementById('modalSheet').scrollTop = 0;
+    }
+  }
+
+  function openModal(collection, idx, initialTab) {
+    populateModal(collection, idx, initialTab || 'board');
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
   }
 
-  function closeLightbox() {
-    lb.classList.remove('active');
+  function closeModal() {
+    stopModalVideo();
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
-    setTimeout(() => { lbImg.src = ''; }, 350);
   }
 
-  document.querySelectorAll('.work-card').forEach(card => {
-    card.addEventListener('click', () => openLightbox(card));
-  });
-  document.getElementById('lb-close').addEventListener('click', closeLightbox);
-  lb.addEventListener('click', e => { if (e.target === lb) closeLightbox(); });
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+  function toggleZoom() {
+    if (activeModalTab === 'video') return;
+    const zoomed = modalStage.classList.toggle('zoomed');
+    modalZoomBtn.textContent = zoomed ? I18N[currentLang]['modal.zoomOut'] : I18N[currentLang]['modal.zoomIn'];
+  }
 
-  // Hamburger menu
-  const burger = document.getElementById('burger');
-  const drawer = document.getElementById('drawer');
-  burger.addEventListener('click', () => {
-    burger.classList.toggle('open');
-    drawer.classList.toggle('open');
-    document.body.style.overflow = drawer.classList.contains('open') ? 'hidden' : '';
+  document.getElementById('modalCloseBtn').addEventListener('click', closeModal);
+  modalTabBoard.addEventListener('click', () => setModalMediaTab('board'));
+  modalTabVideo.addEventListener('click', () => setModalMediaTab('video'));
+  modalZoomBtn.addEventListener('click', toggleZoom);
+  modalImg.addEventListener('click', toggleZoom);
+  document.getElementById('modalPrevBtn').addEventListener('click', () => populateModal(activeModalCollection, activeModalIndex - 1, 'board'));
+  document.getElementById('modalNextBtn').addEventListener('click', () => populateModal(activeModalCollection, activeModalIndex + 1, 'board'));
+  modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+
+  document.addEventListener('keydown', e => {
+    if (!modal.classList.contains('open')) return;
+    if (e.key === 'Escape') closeModal();
+    if (e.key === 'ArrowLeft') populateModal(activeModalCollection, activeModalIndex - 1, 'board');
+    if (e.key === 'ArrowRight') populateModal(activeModalCollection, activeModalIndex + 1, 'board');
   });
-  // Close drawer when a link is clicked
-  drawer.querySelectorAll('a').forEach(a => {
-    a.addEventListener('click', () => {
-      burger.classList.remove('open');
-      drawer.classList.remove('open');
-      document.body.style.overflow = '';
+
+  /* ── FILTER BUTTONS ── */
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      currentFilter = btn.dataset.filter;
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.toggle('active', b === btn));
+      renderWorks();
     });
   });
+
+  /* ── LANGUAGE SWITCHER ── */
+  document.querySelectorAll('[data-lang-switch]').forEach(btn => {
+    btn.addEventListener('click', () => applyLanguage(btn.getAttribute('data-lang-switch')));
+  });
+
+  /* ── THEME SWITCHER ── */
+  const themeToggle = document.getElementById('themeToggle');
+  const metaTheme = document.querySelector('meta[name="theme-color"]');
+
+  function syncThemeMeta() {
+    const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+    if (metaTheme) metaTheme.setAttribute('content', isDark ? '#0D0D0C' : '#F4F2EC');
+    themeToggle.setAttribute('aria-pressed', String(isDark));
+  }
+
+  themeToggle.addEventListener('click', () => {
+    const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    try { localStorage.setItem('ym_theme', next); } catch (e) {}
+    syncThemeMeta();
+  });
+  syncThemeMeta();
+
+  /* ── MOBILE DRAWER ── */
+  const burger = document.getElementById('navBurger');
+  const drawer = document.getElementById('mobileDrawer');
+
+  function setDrawer(open) {
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', String(open));
+    drawer.classList.toggle('open', open);
+    drawer.setAttribute('aria-hidden', String(!open));
+    document.body.style.overflow = open ? 'hidden' : '';
+  }
+
+  burger.addEventListener('click', () => setDrawer(!drawer.classList.contains('open')));
+  drawer.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setDrawer(false)));
+
+  /* ── COPY EMAIL BUTTON ── */
+  const copyEmailBtn = document.getElementById('copyEmailBtn');
+  let copyTimer = null;
+  copyEmailBtn.addEventListener('click', () => {
+    const email = 'yusuf23796@gmail.com';
+    const done = () => {
+      copyEmailBtn.classList.add('copied');
+      copyEmailBtn.textContent = I18N[currentLang]['contact.copied'];
+      clearTimeout(copyTimer);
+      copyTimer = setTimeout(() => {
+        copyEmailBtn.classList.remove('copied');
+        copyEmailBtn.textContent = I18N[currentLang]['contact.copy'];
+      }, 2200);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(email).then(done).catch(done);
+    } else {
+      const ta = document.createElement('textarea');
+      ta.value = email;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+      done();
+    }
+  });
+
+  /* ── LIVE JAKARTA CLOCK (WIB) ── */
+  const clockEl = document.getElementById('jakartaClock');
+  function updateClock() {
+    try {
+      const now = new Intl.DateTimeFormat('en-GB', {
+        timeZone: 'Asia/Jakarta',
+        hour: '2-digit',
+        minute: '2-digit',
+        hour12: false
+      }).format(new Date());
+      clockEl.textContent = `JAKARTA, ID — ${now} WIB`;
+    } catch (e) {
+      clockEl.textContent = 'JAKARTA, ID — WIB';
+    }
+  }
+  updateClock();
+  setInterval(updateClock, 30000);
+
+  /* ── SCROLL PROGRESS + ACTIVE NAV LINK ── */
+  const progressBar = document.getElementById('scrollProgress');
+  const sections = ['works', 'ai-lab', 'archive', 'about', 'experience', 'services', 'contact']
+    .map(id => document.getElementById(id))
+    .filter(Boolean);
+  const navLinks = Array.from(document.querySelectorAll('.nav-links a'));
+
+  function onScroll() {
+    const doc = document.documentElement;
+    const maxScroll = doc.scrollHeight - window.innerHeight;
+    const pct = maxScroll > 0 ? Math.min(100, (window.scrollY / maxScroll) * 100) : 0;
+    progressBar.style.width = pct + '%';
+
+    const scrollPos = window.scrollY + 140;
+    let currentId = '';
+    for (const sec of sections) {
+      if (scrollPos >= sec.offsetTop) currentId = sec.id;
+    }
+    navLinks.forEach(a => {
+      a.classList.toggle('active', a.getAttribute('href') === '#' + currentId);
+    });
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  /* ── SCROLL REVEAL ── */
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08 });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  /* ── INIT ── */
+  applyLanguage(currentLang);
+})();
 </script>
 </body>
 </html>
